@@ -1,0 +1,1408 @@
+[
+  {
+    "title": "Identifier les modes",
+    "prompt": "Indique le mode de la forme verbale citée.",
+    "questions": [
+      {
+        "text": "Je constate qu’il pleut.",
+        "target": "pleut",
+        "answer": "Indicatif",
+        "options": [
+          "Indicatif",
+          "Subjonctif",
+          "Impératif",
+          "Infinitif",
+          "Participe"
+        ],
+        "explanation": "« pleut » relève du mode indicatif."
+      },
+      {
+        "text": "Il faut que tu partes.",
+        "target": "partes",
+        "answer": "Subjonctif",
+        "options": [
+          "Indicatif",
+          "Subjonctif",
+          "Impératif",
+          "Infinitif",
+          "Participe"
+        ],
+        "explanation": "« partes » relève du mode subjonctif."
+      },
+      {
+        "text": "Fermez la porte !",
+        "target": "Fermez",
+        "answer": "Impératif",
+        "options": [
+          "Indicatif",
+          "Subjonctif",
+          "Impératif",
+          "Infinitif",
+          "Participe"
+        ],
+        "explanation": "« Fermez » relève du mode impératif."
+      },
+      {
+        "text": "Elle souhaite apprendre.",
+        "target": "apprendre",
+        "answer": "Infinitif",
+        "options": [
+          "Indicatif",
+          "Subjonctif",
+          "Impératif",
+          "Infinitif",
+          "Participe"
+        ],
+        "explanation": "« apprendre » relève du mode infinitif."
+      },
+      {
+        "text": "Souriant, il entra.",
+        "target": "Souriant",
+        "answer": "Participe",
+        "options": [
+          "Indicatif",
+          "Subjonctif",
+          "Impératif",
+          "Infinitif",
+          "Participe"
+        ],
+        "explanation": "« Souriant » relève du mode participe."
+      },
+      {
+        "text": "Nous avons gagné.",
+        "target": "avons gagné",
+        "answer": "Indicatif",
+        "options": [
+          "Indicatif",
+          "Subjonctif",
+          "Impératif",
+          "Infinitif",
+          "Participe"
+        ],
+        "explanation": "« avons gagné » relève du mode indicatif."
+      },
+      {
+        "text": "Pourvu qu’il réussisse !",
+        "target": "réussisse",
+        "answer": "Subjonctif",
+        "options": [
+          "Indicatif",
+          "Subjonctif",
+          "Impératif",
+          "Infinitif",
+          "Participe"
+        ],
+        "explanation": "« réussisse » relève du mode subjonctif."
+      },
+      {
+        "text": "Soyez prudents !",
+        "target": "Soyez",
+        "answer": "Impératif",
+        "options": [
+          "Indicatif",
+          "Subjonctif",
+          "Impératif",
+          "Infinitif",
+          "Participe"
+        ],
+        "explanation": "« Soyez » relève du mode impératif."
+      },
+      {
+        "text": "Avoir terminé serait idéal.",
+        "target": "Avoir terminé",
+        "answer": "Infinitif",
+        "options": [
+          "Indicatif",
+          "Subjonctif",
+          "Impératif",
+          "Infinitif",
+          "Participe"
+        ],
+        "explanation": "« Avoir terminé » relève du mode infinitif."
+      },
+      {
+        "text": "Ayant compris, elle répondit.",
+        "target": "Ayant compris",
+        "answer": "Participe",
+        "options": [
+          "Indicatif",
+          "Subjonctif",
+          "Impératif",
+          "Infinitif",
+          "Participe"
+        ],
+        "explanation": "« Ayant compris » relève du mode participe."
+      }
+    ]
+  },
+  {
+    "title": "Identifier les temps de l’indicatif",
+    "prompt": "Indique le temps de la forme citée.",
+    "questions": [
+      {
+        "text": "Il dessine.",
+        "target": "dessine",
+        "answer": "Présent",
+        "options": [
+          "Présent",
+          "Imparfait",
+          "Passé simple",
+          "Futur",
+          "Conditionnel présent",
+          "Passé composé",
+          "Plus-que-parfait",
+          "Passé antérieur",
+          "Futur antérieur",
+          "Conditionnel passé"
+        ],
+        "explanation": "La forme « dessine » est au présent de l’indicatif."
+      },
+      {
+        "text": "Il dessinait.",
+        "target": "dessinait",
+        "answer": "Imparfait",
+        "options": [
+          "Présent",
+          "Imparfait",
+          "Passé simple",
+          "Futur",
+          "Conditionnel présent",
+          "Passé composé",
+          "Plus-que-parfait",
+          "Passé antérieur",
+          "Futur antérieur",
+          "Conditionnel passé"
+        ],
+        "explanation": "La forme « dessinait » est au imparfait de l’indicatif."
+      },
+      {
+        "text": "Il dessina.",
+        "target": "dessina",
+        "answer": "Passé simple",
+        "options": [
+          "Présent",
+          "Imparfait",
+          "Passé simple",
+          "Futur",
+          "Conditionnel présent",
+          "Passé composé",
+          "Plus-que-parfait",
+          "Passé antérieur",
+          "Futur antérieur",
+          "Conditionnel passé"
+        ],
+        "explanation": "La forme « dessina » est au passé simple de l’indicatif."
+      },
+      {
+        "text": "Il dessinera.",
+        "target": "dessinera",
+        "answer": "Futur",
+        "options": [
+          "Présent",
+          "Imparfait",
+          "Passé simple",
+          "Futur",
+          "Conditionnel présent",
+          "Passé composé",
+          "Plus-que-parfait",
+          "Passé antérieur",
+          "Futur antérieur",
+          "Conditionnel passé"
+        ],
+        "explanation": "La forme « dessinera » est au futur de l’indicatif."
+      },
+      {
+        "text": "Il dessinerait.",
+        "target": "dessinerait",
+        "answer": "Conditionnel présent",
+        "options": [
+          "Présent",
+          "Imparfait",
+          "Passé simple",
+          "Futur",
+          "Conditionnel présent",
+          "Passé composé",
+          "Plus-que-parfait",
+          "Passé antérieur",
+          "Futur antérieur",
+          "Conditionnel passé"
+        ],
+        "explanation": "La forme « dessinerait » est au conditionnel présent de l’indicatif."
+      },
+      {
+        "text": "Il a dessiné.",
+        "target": "a dessiné",
+        "answer": "Passé composé",
+        "options": [
+          "Présent",
+          "Imparfait",
+          "Passé simple",
+          "Futur",
+          "Conditionnel présent",
+          "Passé composé",
+          "Plus-que-parfait",
+          "Passé antérieur",
+          "Futur antérieur",
+          "Conditionnel passé"
+        ],
+        "explanation": "La forme « a dessiné » est au passé composé de l’indicatif."
+      },
+      {
+        "text": "Il avait dessiné.",
+        "target": "avait dessiné",
+        "answer": "Plus-que-parfait",
+        "options": [
+          "Présent",
+          "Imparfait",
+          "Passé simple",
+          "Futur",
+          "Conditionnel présent",
+          "Passé composé",
+          "Plus-que-parfait",
+          "Passé antérieur",
+          "Futur antérieur",
+          "Conditionnel passé"
+        ],
+        "explanation": "La forme « avait dessiné » est au plus-que-parfait de l’indicatif."
+      },
+      {
+        "text": "Il eut dessiné.",
+        "target": "eut dessiné",
+        "answer": "Passé antérieur",
+        "options": [
+          "Présent",
+          "Imparfait",
+          "Passé simple",
+          "Futur",
+          "Conditionnel présent",
+          "Passé composé",
+          "Plus-que-parfait",
+          "Passé antérieur",
+          "Futur antérieur",
+          "Conditionnel passé"
+        ],
+        "explanation": "La forme « eut dessiné » est au passé antérieur de l’indicatif."
+      },
+      {
+        "text": "Il aura dessiné.",
+        "target": "aura dessiné",
+        "answer": "Futur antérieur",
+        "options": [
+          "Présent",
+          "Imparfait",
+          "Passé simple",
+          "Futur",
+          "Conditionnel présent",
+          "Passé composé",
+          "Plus-que-parfait",
+          "Passé antérieur",
+          "Futur antérieur",
+          "Conditionnel passé"
+        ],
+        "explanation": "La forme « aura dessiné » est au futur antérieur de l’indicatif."
+      },
+      {
+        "text": "Il aurait dessiné.",
+        "target": "aurait dessiné",
+        "answer": "Conditionnel passé",
+        "options": [
+          "Présent",
+          "Imparfait",
+          "Passé simple",
+          "Futur",
+          "Conditionnel présent",
+          "Passé composé",
+          "Plus-que-parfait",
+          "Passé antérieur",
+          "Futur antérieur",
+          "Conditionnel passé"
+        ],
+        "explanation": "La forme « aurait dessiné » est au conditionnel passé de l’indicatif."
+      }
+    ]
+  },
+  {
+    "title": "Associer temps simples et composés",
+    "prompt": "Quel temps composé correspond au temps simple cité ?",
+    "questions": [
+      {
+        "text": "Il court.",
+        "target": "court",
+        "answer": "Passé composé",
+        "options": [
+          "Passé composé",
+          "Plus-que-parfait",
+          "Passé antérieur",
+          "Futur antérieur",
+          "Conditionnel passé",
+          "Subjonctif passé",
+          "Subjonctif plus-que-parfait",
+          "Impératif passé"
+        ],
+        "explanation": "« court » : Passé composé."
+      },
+      {
+        "text": "Il courait.",
+        "target": "courait",
+        "answer": "Plus-que-parfait",
+        "options": [
+          "Passé composé",
+          "Plus-que-parfait",
+          "Passé antérieur",
+          "Futur antérieur",
+          "Conditionnel passé",
+          "Subjonctif passé",
+          "Subjonctif plus-que-parfait",
+          "Impératif passé"
+        ],
+        "explanation": "« courait » : Plus-que-parfait."
+      },
+      {
+        "text": "Il courut.",
+        "target": "courut",
+        "answer": "Passé antérieur",
+        "options": [
+          "Passé composé",
+          "Plus-que-parfait",
+          "Passé antérieur",
+          "Futur antérieur",
+          "Conditionnel passé",
+          "Subjonctif passé",
+          "Subjonctif plus-que-parfait",
+          "Impératif passé"
+        ],
+        "explanation": "« courut » : Passé antérieur."
+      },
+      {
+        "text": "Il courra.",
+        "target": "courra",
+        "answer": "Futur antérieur",
+        "options": [
+          "Passé composé",
+          "Plus-que-parfait",
+          "Passé antérieur",
+          "Futur antérieur",
+          "Conditionnel passé",
+          "Subjonctif passé",
+          "Subjonctif plus-que-parfait",
+          "Impératif passé"
+        ],
+        "explanation": "« courra » : Futur antérieur."
+      },
+      {
+        "text": "Il courrait.",
+        "target": "courrait",
+        "answer": "Conditionnel passé",
+        "options": [
+          "Passé composé",
+          "Plus-que-parfait",
+          "Passé antérieur",
+          "Futur antérieur",
+          "Conditionnel passé",
+          "Subjonctif passé",
+          "Subjonctif plus-que-parfait",
+          "Impératif passé"
+        ],
+        "explanation": "« courrait » : Conditionnel passé."
+      },
+      {
+        "text": "Qu’il coure !",
+        "target": "coure",
+        "answer": "Subjonctif passé",
+        "options": [
+          "Passé composé",
+          "Plus-que-parfait",
+          "Passé antérieur",
+          "Futur antérieur",
+          "Conditionnel passé",
+          "Subjonctif passé",
+          "Subjonctif plus-que-parfait",
+          "Impératif passé"
+        ],
+        "explanation": "« coure » : Subjonctif passé."
+      },
+      {
+        "text": "Qu’il courût.",
+        "target": "courût",
+        "answer": "Subjonctif plus-que-parfait",
+        "options": [
+          "Passé composé",
+          "Plus-que-parfait",
+          "Passé antérieur",
+          "Futur antérieur",
+          "Conditionnel passé",
+          "Subjonctif passé",
+          "Subjonctif plus-que-parfait",
+          "Impératif passé"
+        ],
+        "explanation": "« courût » : Subjonctif plus-que-parfait."
+      },
+      {
+        "text": "Cours !",
+        "target": "Cours",
+        "answer": "Impératif passé",
+        "options": [
+          "Passé composé",
+          "Plus-que-parfait",
+          "Passé antérieur",
+          "Futur antérieur",
+          "Conditionnel passé",
+          "Subjonctif passé",
+          "Subjonctif plus-que-parfait",
+          "Impératif passé"
+        ],
+        "explanation": "« Cours » : Impératif passé."
+      }
+    ]
+  },
+  {
+    "title": "Aspect verbal",
+    "prompt": "Quel aspect la forme citée marque-t-elle ?",
+    "questions": [
+      {
+        "text": "Elle préparait le repas.",
+        "target": "préparait",
+        "answer": "Inaccompli",
+        "options": [
+          "Accompli",
+          "Inaccompli"
+        ],
+        "explanation": "« préparait » : Inaccompli."
+      },
+      {
+        "text": "Elle avait préparé le repas.",
+        "target": "avait préparé",
+        "answer": "Accompli",
+        "options": [
+          "Accompli",
+          "Inaccompli"
+        ],
+        "explanation": "« avait préparé » : Accompli."
+      },
+      {
+        "text": "Nous observons les oiseaux.",
+        "target": "observons",
+        "answer": "Inaccompli",
+        "options": [
+          "Accompli",
+          "Inaccompli"
+        ],
+        "explanation": "« observons » : Inaccompli."
+      },
+      {
+        "text": "Nous avons observé les oiseaux.",
+        "target": "avons observé",
+        "answer": "Accompli",
+        "options": [
+          "Accompli",
+          "Inaccompli"
+        ],
+        "explanation": "« avons observé » : Accompli."
+      },
+      {
+        "text": "Il attendra.",
+        "target": "attendra",
+        "answer": "Inaccompli",
+        "options": [
+          "Accompli",
+          "Inaccompli"
+        ],
+        "explanation": "« attendra » : Inaccompli."
+      },
+      {
+        "text": "Il aura attendu.",
+        "target": "aura attendu",
+        "answer": "Accompli",
+        "options": [
+          "Accompli",
+          "Inaccompli"
+        ],
+        "explanation": "« aura attendu » : Accompli."
+      }
+    ]
+  },
+  {
+    "title": "Système des temps",
+    "prompt": "Quelle valeur du temps composé le contexte met-il en évidence ?",
+    "questions": [
+      {
+        "text": "Elle relit le courrier qu’elle a ouvert hier.",
+        "target": "a ouvert",
+        "answer": "Antériorité",
+        "options": [
+          "Antériorité",
+          "État résultant"
+        ],
+        "explanation": "« a ouvert » : Antériorité."
+      },
+      {
+        "text": "Il a cassé ses lunettes : il ne voit plus correctement.",
+        "target": "a cassé",
+        "answer": "État résultant",
+        "options": [
+          "Antériorité",
+          "État résultant"
+        ],
+        "explanation": "« a cassé » : État résultant."
+      },
+      {
+        "text": "Il reconnut la chanson qu’il avait entendue la veille.",
+        "target": "avait entendue",
+        "answer": "Antériorité",
+        "options": [
+          "Antériorité",
+          "État résultant"
+        ],
+        "explanation": "« avait entendue » : Antériorité."
+      },
+      {
+        "text": "La neige avait fondu : le sol était détrempé.",
+        "target": "avait fondu",
+        "answer": "État résultant",
+        "options": [
+          "Antériorité",
+          "État résultant"
+        ],
+        "explanation": "« avait fondu » : État résultant."
+      },
+      {
+        "text": "Quand tu auras fini, tu sortiras.",
+        "target": "auras fini",
+        "answer": "Antériorité",
+        "options": [
+          "Antériorité",
+          "État résultant"
+        ],
+        "explanation": "« auras fini » : Antériorité."
+      },
+      {
+        "text": "Elle a perdu sa clé : elle ne peut plus entrer.",
+        "target": "a perdu",
+        "answer": "État résultant",
+        "options": [
+          "Antériorité",
+          "État résultant"
+        ],
+        "explanation": "« a perdu » : État résultant."
+      }
+    ]
+  },
+  {
+    "title": "Valeurs du présent",
+    "prompt": "Quelle est la valeur du présent cité ?",
+    "questions": [
+      {
+        "text": "Je vous remercie de votre aide.",
+        "target": "remercie",
+        "answer": "Énonciation",
+        "options": [
+          "Énonciation",
+          "Habitude",
+          "Vérité générale",
+          "Passé proche",
+          "Futur proche",
+          "Narration"
+        ],
+        "explanation": "« remercie » : Énonciation."
+      },
+      {
+        "text": "Tous les étés, nous séjournons en Bretagne.",
+        "target": "séjournons",
+        "answer": "Habitude",
+        "options": [
+          "Énonciation",
+          "Habitude",
+          "Vérité générale",
+          "Passé proche",
+          "Futur proche",
+          "Narration"
+        ],
+        "explanation": "« séjournons » : Habitude."
+      },
+      {
+        "text": "Le triangle possède trois côtés.",
+        "target": "possède",
+        "answer": "Vérité générale",
+        "options": [
+          "Énonciation",
+          "Habitude",
+          "Vérité générale",
+          "Passé proche",
+          "Futur proche",
+          "Narration"
+        ],
+        "explanation": "« possède » : Vérité générale."
+      },
+      {
+        "text": "Il vient de rentrer.",
+        "target": "vient",
+        "answer": "Passé proche",
+        "options": [
+          "Énonciation",
+          "Habitude",
+          "Vérité générale",
+          "Passé proche",
+          "Futur proche",
+          "Narration"
+        ],
+        "explanation": "« vient » : Passé proche."
+      },
+      {
+        "text": "Nous embarquons dans une heure.",
+        "target": "embarquons",
+        "answer": "Futur proche",
+        "options": [
+          "Énonciation",
+          "Habitude",
+          "Vérité générale",
+          "Passé proche",
+          "Futur proche",
+          "Narration"
+        ],
+        "explanation": "« embarquons » : Futur proche."
+      },
+      {
+        "text": "En 1789, les révolutionnaires prennent la Bastille.",
+        "target": "prennent",
+        "answer": "Narration",
+        "options": [
+          "Énonciation",
+          "Habitude",
+          "Vérité générale",
+          "Passé proche",
+          "Futur proche",
+          "Narration"
+        ],
+        "explanation": "« prennent » : Narration."
+      },
+      {
+        "text": "Je vous annonce une bonne nouvelle.",
+        "target": "annonce",
+        "answer": "Énonciation",
+        "options": [
+          "Énonciation",
+          "Habitude",
+          "Vérité générale",
+          "Passé proche",
+          "Futur proche",
+          "Narration"
+        ],
+        "explanation": "« annonce » : Énonciation."
+      },
+      {
+        "text": "Chaque soir, le chat réclame sa pâtée.",
+        "target": "réclame",
+        "answer": "Habitude",
+        "options": [
+          "Énonciation",
+          "Habitude",
+          "Vérité générale",
+          "Passé proche",
+          "Futur proche",
+          "Narration"
+        ],
+        "explanation": "« réclame » : Habitude."
+      },
+      {
+        "text": "La Terre tourne autour du Soleil.",
+        "target": "tourne",
+        "answer": "Vérité générale",
+        "options": [
+          "Énonciation",
+          "Habitude",
+          "Vérité générale",
+          "Passé proche",
+          "Futur proche",
+          "Narration"
+        ],
+        "explanation": "« tourne » : Vérité générale."
+      },
+      {
+        "text": "Soudain, le chevalier dégaine son épée.",
+        "target": "dégaine",
+        "answer": "Narration",
+        "options": [
+          "Énonciation",
+          "Habitude",
+          "Vérité générale",
+          "Passé proche",
+          "Futur proche",
+          "Narration"
+        ],
+        "explanation": "« dégaine » : Narration."
+      }
+    ]
+  },
+  {
+    "title": "Valeurs de l’imparfait",
+    "prompt": "Quelle valeur de l’imparfait domine ?",
+    "questions": [
+      {
+        "text": "Elle lisait quand le téléphone sonna.",
+        "target": "lisait",
+        "answer": "Second plan",
+        "options": [
+          "Second plan",
+          "Habitude",
+          "Description",
+          "Fait ultérieur dans un récit au passé"
+        ],
+        "explanation": "« lisait » : Second plan."
+      },
+      {
+        "text": "Chaque lundi, il nageait.",
+        "target": "nageait",
+        "answer": "Habitude",
+        "options": [
+          "Second plan",
+          "Habitude",
+          "Description",
+          "Fait ultérieur dans un récit au passé"
+        ],
+        "explanation": "« nageait » : Habitude."
+      },
+      {
+        "text": "La pièce était sombre et étroite.",
+        "target": "était",
+        "answer": "Description",
+        "options": [
+          "Second plan",
+          "Habitude",
+          "Description",
+          "Fait ultérieur dans un récit au passé"
+        ],
+        "explanation": "« était » : Description."
+      },
+      {
+        "text": "Il signa le contrat. Trois jours plus tard, il quittait le pays.",
+        "target": "quittait",
+        "answer": "Fait ultérieur dans un récit au passé",
+        "options": [
+          "Second plan",
+          "Habitude",
+          "Description",
+          "Fait ultérieur dans un récit au passé"
+        ],
+        "explanation": "« quittait » : Fait ultérieur dans un récit au passé."
+      },
+      {
+        "text": "Les enfants dormaient quand le tonnerre gronda.",
+        "target": "dormaient",
+        "answer": "Second plan",
+        "options": [
+          "Second plan",
+          "Habitude",
+          "Description",
+          "Fait ultérieur dans un récit au passé"
+        ],
+        "explanation": "« dormaient » : Second plan."
+      },
+      {
+        "text": "Tous les hivers, le lac gelait.",
+        "target": "gelait",
+        "answer": "Habitude",
+        "options": [
+          "Second plan",
+          "Habitude",
+          "Description",
+          "Fait ultérieur dans un récit au passé"
+        ],
+        "explanation": "« gelait » : Habitude."
+      },
+      {
+        "text": "Ses cheveux étaient noirs.",
+        "target": "étaient",
+        "answer": "Description",
+        "options": [
+          "Second plan",
+          "Habitude",
+          "Description",
+          "Fait ultérieur dans un récit au passé"
+        ],
+        "explanation": "« étaient » : Description."
+      },
+      {
+        "text": "Elle obtint son diplôme. Un mois plus tard, elle entrait dans la vie active.",
+        "target": "entrait",
+        "answer": "Fait ultérieur dans un récit au passé",
+        "options": [
+          "Second plan",
+          "Habitude",
+          "Description",
+          "Fait ultérieur dans un récit au passé"
+        ],
+        "explanation": "« entrait » : Fait ultérieur dans un récit au passé."
+      }
+    ]
+  },
+  {
+    "title": "Imparfait et passé simple",
+    "prompt": "Quelle valeur domine pour la forme citée ?",
+    "questions": [
+      {
+        "text": "Le vent soufflait quand la branche céda.",
+        "target": "soufflait",
+        "answer": "Second plan",
+        "options": [
+          "Second plan",
+          "Action délimitée de premier plan",
+          "Succession d’actions",
+          "Description",
+          "Habitude"
+        ],
+        "explanation": "« soufflait » : Second plan."
+      },
+      {
+        "text": "Le vent soufflait quand la branche céda.",
+        "target": "céda",
+        "answer": "Action délimitée de premier plan",
+        "options": [
+          "Second plan",
+          "Action délimitée de premier plan",
+          "Succession d’actions",
+          "Description",
+          "Habitude"
+        ],
+        "explanation": "« céda » : Action délimitée de premier plan."
+      },
+      {
+        "text": "Il ouvrit le coffre, prit la lettre et sortit.",
+        "target": "prit",
+        "answer": "Succession d’actions",
+        "options": [
+          "Second plan",
+          "Action délimitée de premier plan",
+          "Succession d’actions",
+          "Description",
+          "Habitude"
+        ],
+        "explanation": "« prit » : Succession d’actions."
+      },
+      {
+        "text": "La forêt était dense.",
+        "target": "était",
+        "answer": "Description",
+        "options": [
+          "Second plan",
+          "Action délimitée de premier plan",
+          "Succession d’actions",
+          "Description",
+          "Habitude"
+        ],
+        "explanation": "« était » : Description."
+      },
+      {
+        "text": "Chaque matin, elle traversait le pont.",
+        "target": "traversait",
+        "answer": "Habitude",
+        "options": [
+          "Second plan",
+          "Action délimitée de premier plan",
+          "Succession d’actions",
+          "Description",
+          "Habitude"
+        ],
+        "explanation": "« traversait » : Habitude."
+      },
+      {
+        "text": "Il travaillait lorsque la lampe s’éteignit.",
+        "target": "s’éteignit",
+        "answer": "Action délimitée de premier plan",
+        "options": [
+          "Second plan",
+          "Action délimitée de premier plan",
+          "Succession d’actions",
+          "Description",
+          "Habitude"
+        ],
+        "explanation": "« s’éteignit » : Action délimitée de premier plan."
+      },
+      {
+        "text": "Il descendit, courut et sauta.",
+        "target": "courut",
+        "answer": "Succession d’actions",
+        "options": [
+          "Second plan",
+          "Action délimitée de premier plan",
+          "Succession d’actions",
+          "Description",
+          "Habitude"
+        ],
+        "explanation": "« courut » : Succession d’actions."
+      },
+      {
+        "text": "La foule attendait quand le spectacle commença.",
+        "target": "attendait",
+        "answer": "Second plan",
+        "options": [
+          "Second plan",
+          "Action délimitée de premier plan",
+          "Succession d’actions",
+          "Description",
+          "Habitude"
+        ],
+        "explanation": "« attendait » : Second plan."
+      }
+    ]
+  },
+  {
+    "title": "Futur et futur antérieur",
+    "prompt": "Quelle valeur domine ?",
+    "questions": [
+      {
+        "text": "Nous arriverons samedi.",
+        "target": "arriverons",
+        "answer": "Action à venir",
+        "options": [
+          "Action à venir",
+          "Anticipation dans un récit au passé",
+          "Ordre ou conseil",
+          "Atténuation",
+          "Hypothèse"
+        ],
+        "explanation": "« arriverons » : Action à venir."
+      },
+      {
+        "text": "Il naquit en 1850 et deviendra médecin.",
+        "target": "deviendra",
+        "answer": "Anticipation dans un récit au passé",
+        "options": [
+          "Action à venir",
+          "Anticipation dans un récit au passé",
+          "Ordre ou conseil",
+          "Atténuation",
+          "Hypothèse"
+        ],
+        "explanation": "« deviendra » : Anticipation dans un récit au passé."
+      },
+      {
+        "text": "Tu fermeras la fenêtre avant de partir.",
+        "target": "fermeras",
+        "answer": "Ordre ou conseil",
+        "options": [
+          "Action à venir",
+          "Anticipation dans un récit au passé",
+          "Ordre ou conseil",
+          "Atténuation",
+          "Hypothèse"
+        ],
+        "explanation": "« fermeras » : Ordre ou conseil."
+      },
+      {
+        "text": "Je vous dirai que votre proposition me paraît délicate.",
+        "target": "dirai",
+        "answer": "Atténuation",
+        "options": [
+          "Action à venir",
+          "Anticipation dans un récit au passé",
+          "Ordre ou conseil",
+          "Atténuation",
+          "Hypothèse"
+        ],
+        "explanation": "« dirai » : Atténuation."
+      },
+      {
+        "text": "On frappe : ce sera le livreur.",
+        "target": "sera",
+        "answer": "Hypothèse",
+        "options": [
+          "Action à venir",
+          "Anticipation dans un récit au passé",
+          "Ordre ou conseil",
+          "Atténuation",
+          "Hypothèse"
+        ],
+        "explanation": "« sera » : Hypothèse."
+      },
+      {
+        "text": "Vous aurez rangé vos affaires avant midi !",
+        "target": "aurez rangé",
+        "answer": "Ordre ou conseil",
+        "options": [
+          "Action à venir",
+          "Anticipation dans un récit au passé",
+          "Ordre ou conseil",
+          "Atténuation",
+          "Hypothèse"
+        ],
+        "explanation": "« aurez rangé » : Ordre ou conseil."
+      },
+      {
+        "text": "Demain, le magasin ouvrira à neuf heures.",
+        "target": "ouvrira",
+        "answer": "Action à venir",
+        "options": [
+          "Action à venir",
+          "Anticipation dans un récit au passé",
+          "Ordre ou conseil",
+          "Atténuation",
+          "Hypothèse"
+        ],
+        "explanation": "« ouvrira » : Action à venir."
+      },
+      {
+        "text": "Ce bruit ? Ce sera le vent.",
+        "target": "sera",
+        "answer": "Hypothèse",
+        "options": [
+          "Action à venir",
+          "Anticipation dans un récit au passé",
+          "Ordre ou conseil",
+          "Atténuation",
+          "Hypothèse"
+        ],
+        "explanation": "« sera » : Hypothèse."
+      }
+    ]
+  },
+  {
+    "title": "Conditionnel",
+    "prompt": "Quelle valeur domine ?",
+    "questions": [
+      {
+        "text": "Elle promit qu’elle écrirait.",
+        "target": "écrirait",
+        "answer": "Futur dans le passé",
+        "options": [
+          "Futur dans le passé",
+          "Hypothèse",
+          "Souhait",
+          "Demande polie",
+          "Regret ou fait possible non réalisé"
+        ],
+        "explanation": "« écrirait » : Futur dans le passé."
+      },
+      {
+        "text": "Si j’avais le temps, je jardinerais.",
+        "target": "jardinerais",
+        "answer": "Hypothèse",
+        "options": [
+          "Futur dans le passé",
+          "Hypothèse",
+          "Souhait",
+          "Demande polie",
+          "Regret ou fait possible non réalisé"
+        ],
+        "explanation": "« jardinerais » : Hypothèse."
+      },
+      {
+        "text": "J’aimerais découvrir le Japon.",
+        "target": "aimerais",
+        "answer": "Souhait",
+        "options": [
+          "Futur dans le passé",
+          "Hypothèse",
+          "Souhait",
+          "Demande polie",
+          "Regret ou fait possible non réalisé"
+        ],
+        "explanation": "« aimerais » : Souhait."
+      },
+      {
+        "text": "Pourriez-vous fermer la porte ?",
+        "target": "Pourriez",
+        "answer": "Demande polie",
+        "options": [
+          "Futur dans le passé",
+          "Hypothèse",
+          "Souhait",
+          "Demande polie",
+          "Regret ou fait possible non réalisé"
+        ],
+        "explanation": "« Pourriez » : Demande polie."
+      },
+      {
+        "text": "J’aurais préféré partir plus tôt.",
+        "target": "aurais préféré",
+        "answer": "Regret ou fait possible non réalisé",
+        "options": [
+          "Futur dans le passé",
+          "Hypothèse",
+          "Souhait",
+          "Demande polie",
+          "Regret ou fait possible non réalisé"
+        ],
+        "explanation": "« aurais préféré » : Regret ou fait possible non réalisé."
+      },
+      {
+        "text": "Il pensait que nous gagnerions.",
+        "target": "gagnerions",
+        "answer": "Futur dans le passé",
+        "options": [
+          "Futur dans le passé",
+          "Hypothèse",
+          "Souhait",
+          "Demande polie",
+          "Regret ou fait possible non réalisé"
+        ],
+        "explanation": "« gagnerions » : Futur dans le passé."
+      },
+      {
+        "text": "Sans ce retard, nous aurions gagné.",
+        "target": "aurions gagné",
+        "answer": "Regret ou fait possible non réalisé",
+        "options": [
+          "Futur dans le passé",
+          "Hypothèse",
+          "Souhait",
+          "Demande polie",
+          "Regret ou fait possible non réalisé"
+        ],
+        "explanation": "« aurions gagné » : Regret ou fait possible non réalisé."
+      },
+      {
+        "text": "J’aurais souhaité obtenir un rendez-vous, s’il vous plaît.",
+        "target": "aurais souhaité",
+        "answer": "Demande polie",
+        "options": [
+          "Futur dans le passé",
+          "Hypothèse",
+          "Souhait",
+          "Demande polie",
+          "Regret ou fait possible non réalisé"
+        ],
+        "explanation": "« aurais souhaité » : Demande polie."
+      }
+    ]
+  },
+  {
+    "title": "Indicatif ou subjonctif",
+    "prompt": "Quel mode convient dans ce contexte ?",
+    "questions": [
+      {
+        "text": "Je sais qu’il viendra.",
+        "target": "viendra",
+        "answer": "Indicatif",
+        "options": [
+          "Indicatif",
+          "Subjonctif"
+        ],
+        "explanation": "« viendra » : Indicatif."
+      },
+      {
+        "text": "Je souhaite qu’il vienne.",
+        "target": "vienne",
+        "answer": "Subjonctif",
+        "options": [
+          "Indicatif",
+          "Subjonctif"
+        ],
+        "explanation": "« vienne » : Subjonctif."
+      },
+      {
+        "text": "Il est possible qu’elle soit absente.",
+        "target": "soit",
+        "answer": "Subjonctif",
+        "options": [
+          "Indicatif",
+          "Subjonctif"
+        ],
+        "explanation": "« soit » : Subjonctif."
+      },
+      {
+        "text": "Je constate qu’elle est absente.",
+        "target": "est",
+        "answer": "Indicatif",
+        "options": [
+          "Indicatif",
+          "Subjonctif"
+        ],
+        "explanation": "« est » : Indicatif."
+      },
+      {
+        "text": "Nous exigeons que vous répondiez.",
+        "target": "répondiez",
+        "answer": "Subjonctif",
+        "options": [
+          "Indicatif",
+          "Subjonctif"
+        ],
+        "explanation": "« répondiez » : Subjonctif."
+      },
+      {
+        "text": "Je suis certain qu’il réussira.",
+        "target": "réussira",
+        "answer": "Indicatif",
+        "options": [
+          "Indicatif",
+          "Subjonctif"
+        ],
+        "explanation": "« réussira » : Indicatif."
+      },
+      {
+        "text": "Elle doute qu’il puisse venir.",
+        "target": "puisse",
+        "answer": "Subjonctif",
+        "options": [
+          "Indicatif",
+          "Subjonctif"
+        ],
+        "explanation": "« puisse » : Subjonctif."
+      },
+      {
+        "text": "Il affirme qu’il peut venir.",
+        "target": "peut",
+        "answer": "Indicatif",
+        "options": [
+          "Indicatif",
+          "Subjonctif"
+        ],
+        "explanation": "« peut » : Indicatif."
+      },
+      {
+        "text": "Je veux que tu fasses attention.",
+        "target": "fasses",
+        "answer": "Subjonctif",
+        "options": [
+          "Indicatif",
+          "Subjonctif"
+        ],
+        "explanation": "« fasses » : Subjonctif."
+      },
+      {
+        "text": "Je remarque que tu fais attention.",
+        "target": "fais",
+        "answer": "Indicatif",
+        "options": [
+          "Indicatif",
+          "Subjonctif"
+        ],
+        "explanation": "« fais » : Indicatif."
+      }
+    ]
+  },
+  {
+    "title": "Bilan",
+    "prompt": "Identifie précisément la forme ou sa valeur selon les choix proposés.",
+    "questions": [
+      {
+        "text": "Il avait quitté la maison.",
+        "target": "avait quitté",
+        "answer": "Indicatif plus-que-parfait",
+        "options": [
+          "Indicatif plus-que-parfait",
+          "Subjonctif présent",
+          "Impératif présent",
+          "Conditionnel présent : futur dans le passé",
+          "Présent : habitude",
+          "Passé simple : premier plan",
+          "Infinitif passé",
+          "Participe présent"
+        ],
+        "explanation": "« avait quitté » : Indicatif plus-que-parfait."
+      },
+      {
+        "text": "Je souhaite que tu comprennes.",
+        "target": "comprennes",
+        "answer": "Subjonctif présent",
+        "options": [
+          "Indicatif plus-que-parfait",
+          "Subjonctif présent",
+          "Impératif présent",
+          "Conditionnel présent : futur dans le passé",
+          "Présent : habitude",
+          "Passé simple : premier plan",
+          "Infinitif passé",
+          "Participe présent"
+        ],
+        "explanation": "« comprennes » : Subjonctif présent."
+      },
+      {
+        "text": "Écoute attentivement !",
+        "target": "Écoute",
+        "answer": "Impératif présent",
+        "options": [
+          "Indicatif plus-que-parfait",
+          "Subjonctif présent",
+          "Impératif présent",
+          "Conditionnel présent : futur dans le passé",
+          "Présent : habitude",
+          "Passé simple : premier plan",
+          "Infinitif passé",
+          "Participe présent"
+        ],
+        "explanation": "« Écoute » : Impératif présent."
+      },
+      {
+        "text": "Il annonça qu’il partirait.",
+        "target": "partirait",
+        "answer": "Conditionnel présent : futur dans le passé",
+        "options": [
+          "Indicatif plus-que-parfait",
+          "Subjonctif présent",
+          "Impératif présent",
+          "Conditionnel présent : futur dans le passé",
+          "Présent : habitude",
+          "Passé simple : premier plan",
+          "Infinitif passé",
+          "Participe présent"
+        ],
+        "explanation": "« partirait » : Conditionnel présent : futur dans le passé."
+      },
+      {
+        "text": "Chaque jour, elle écrit.",
+        "target": "écrit",
+        "answer": "Présent : habitude",
+        "options": [
+          "Indicatif plus-que-parfait",
+          "Subjonctif présent",
+          "Impératif présent",
+          "Conditionnel présent : futur dans le passé",
+          "Présent : habitude",
+          "Passé simple : premier plan",
+          "Infinitif passé",
+          "Participe présent"
+        ],
+        "explanation": "« écrit » : Présent : habitude."
+      },
+      {
+        "text": "Soudain, la vitre éclata.",
+        "target": "éclata",
+        "answer": "Passé simple : premier plan",
+        "options": [
+          "Indicatif plus-que-parfait",
+          "Subjonctif présent",
+          "Impératif présent",
+          "Conditionnel présent : futur dans le passé",
+          "Présent : habitude",
+          "Passé simple : premier plan",
+          "Infinitif passé",
+          "Participe présent"
+        ],
+        "explanation": "« éclata » : Passé simple : premier plan."
+      },
+      {
+        "text": "Après avoir marché, il se reposa.",
+        "target": "avoir marché",
+        "answer": "Infinitif passé",
+        "options": [
+          "Indicatif plus-que-parfait",
+          "Subjonctif présent",
+          "Impératif présent",
+          "Conditionnel présent : futur dans le passé",
+          "Présent : habitude",
+          "Passé simple : premier plan",
+          "Infinitif passé",
+          "Participe présent"
+        ],
+        "explanation": "« avoir marché » : Infinitif passé."
+      },
+      {
+        "text": "Tremblant de froid, il entra.",
+        "target": "Tremblant",
+        "answer": "Participe présent",
+        "options": [
+          "Indicatif plus-que-parfait",
+          "Subjonctif présent",
+          "Impératif présent",
+          "Conditionnel présent : futur dans le passé",
+          "Présent : habitude",
+          "Passé simple : premier plan",
+          "Infinitif passé",
+          "Participe présent"
+        ],
+        "explanation": "« Tremblant » : Participe présent."
+      }
+    ]
+  }
+]
