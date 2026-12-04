@@ -14,7 +14,7 @@
           "Infinitif",
           "Participe"
         ],
-        "explanation": "« pleut » relève du mode indicatif."
+        "explanation": "Le constat présente la pluie comme un fait réel."
       },
       {
         "text": "Il faut que tu partes.",
@@ -27,7 +27,7 @@
           "Infinitif",
           "Participe"
         ],
-        "explanation": "« partes » relève du mode subjonctif."
+        "explanation": "Il faut que exprime la nécessité : le départ est envisagé."
       },
       {
         "text": "Fermez la porte !",
@@ -40,7 +40,7 @@
           "Infinitif",
           "Participe"
         ],
-        "explanation": "« Fermez » relève du mode impératif."
+        "explanation": "L’ordre est formulé sans sujet exprimé."
       },
       {
         "text": "Elle souhaite apprendre.",
@@ -53,7 +53,7 @@
           "Infinitif",
           "Participe"
         ],
-        "explanation": "« apprendre » relève du mode infinitif."
+        "explanation": "La forme ne porte aucune marque de personne."
       },
       {
         "text": "Souriant, il entra.",
@@ -66,7 +66,7 @@
           "Infinitif",
           "Participe"
         ],
-        "explanation": "« Souriant » relève du mode participe."
+        "explanation": "La terminaison -ant indique le participe présent."
       },
       {
         "text": "Nous avons gagné.",
@@ -79,7 +79,7 @@
           "Infinitif",
           "Participe"
         ],
-        "explanation": "« avons gagné » relève du mode indicatif."
+        "explanation": "Auxiliaire conjugué au présent de l’indicatif et participe passé."
       },
       {
         "text": "Pourvu qu’il réussisse !",
@@ -92,7 +92,7 @@
           "Infinitif",
           "Participe"
         ],
-        "explanation": "« réussisse » relève du mode subjonctif."
+        "explanation": "Pourvu que introduit un souhait."
       },
       {
         "text": "Soyez prudents !",
@@ -105,7 +105,7 @@
           "Infinitif",
           "Participe"
         ],
-        "explanation": "« Soyez » relève du mode impératif."
+        "explanation": "L’ordre est formulé sans sujet exprimé."
       },
       {
         "text": "Avoir terminé serait idéal.",
@@ -118,7 +118,7 @@
           "Infinitif",
           "Participe"
         ],
-        "explanation": "« Avoir terminé » relève du mode infinitif."
+        "explanation": "L’auxiliaire à l’infinitif et le participe passé forment l’infinitif passé."
       },
       {
         "text": "Ayant compris, elle répondit.",
@@ -131,7 +131,7 @@
           "Infinitif",
           "Participe"
         ],
-        "explanation": "« Ayant compris » relève du mode participe."
+        "explanation": "Ayant est le participe présent de avoir : forme composée du participe."
       }
     ]
   },
@@ -155,7 +155,7 @@
           "Futur antérieur",
           "Conditionnel passé"
         ],
-        "explanation": "La forme « dessine » est au présent de l’indicatif."
+        "explanation": "La terminaison -e à la troisième personne marque ici le présent."
       },
       {
         "text": "Il dessinait.",
@@ -173,7 +173,7 @@
           "Futur antérieur",
           "Conditionnel passé"
         ],
-        "explanation": "La forme « dessinait » est au imparfait de l’indicatif."
+        "explanation": "La terminaison -ait marque l’imparfait."
       },
       {
         "text": "Il dessina.",
@@ -191,7 +191,7 @@
           "Futur antérieur",
           "Conditionnel passé"
         ],
-        "explanation": "La forme « dessina » est au passé simple de l’indicatif."
+        "explanation": "La terminaison -a marque le passé simple de ce verbe du premier groupe."
       },
       {
         "text": "Il dessinera.",
@@ -209,7 +209,7 @@
           "Futur antérieur",
           "Conditionnel passé"
         ],
-        "explanation": "La forme « dessinera » est au futur de l’indicatif."
+        "explanation": "La terminaison -era marque le futur."
       },
       {
         "text": "Il dessinerait.",
@@ -227,7 +227,7 @@
           "Futur antérieur",
           "Conditionnel passé"
         ],
-        "explanation": "La forme « dessinerait » est au conditionnel présent de l’indicatif."
+        "explanation": "Le radical du futur et la terminaison -ait forment le conditionnel présent."
       },
       {
         "text": "Il a dessiné.",
@@ -245,7 +245,7 @@
           "Futur antérieur",
           "Conditionnel passé"
         ],
-        "explanation": "La forme « a dessiné » est au passé composé de l’indicatif."
+        "explanation": "Auxiliaire au présent + participe passé."
       },
       {
         "text": "Il avait dessiné.",
@@ -263,7 +263,7 @@
           "Futur antérieur",
           "Conditionnel passé"
         ],
-        "explanation": "La forme « avait dessiné » est au plus-que-parfait de l’indicatif."
+        "explanation": "Auxiliaire à l’imparfait + participe passé."
       },
       {
         "text": "Il eut dessiné.",
@@ -281,7 +281,7 @@
           "Futur antérieur",
           "Conditionnel passé"
         ],
-        "explanation": "La forme « eut dessiné » est au passé antérieur de l’indicatif."
+        "explanation": "Auxiliaire au passé simple + participe passé."
       },
       {
         "text": "Il aura dessiné.",
@@ -299,7 +299,7 @@
           "Futur antérieur",
           "Conditionnel passé"
         ],
-        "explanation": "La forme « aura dessiné » est au futur antérieur de l’indicatif."
+        "explanation": "Auxiliaire au futur + participe passé."
       },
       {
         "text": "Il aurait dessiné.",
@@ -317,7 +317,7 @@
           "Futur antérieur",
           "Conditionnel passé"
         ],
-        "explanation": "La forme « aurait dessiné » est au conditionnel passé de l’indicatif."
+        "explanation": "Auxiliaire au conditionnel présent + participe passé."
       }
     ]
   },
@@ -339,7 +339,7 @@
           "Subjonctif plus-que-parfait",
           "Impératif passé"
         ],
-        "explanation": "« court » : Passé composé."
+        "explanation": "Il a couru : auxiliaire au présent."
       },
       {
         "text": "Il courait.",
@@ -355,7 +355,7 @@
           "Subjonctif plus-que-parfait",
           "Impératif passé"
         ],
-        "explanation": "« courait » : Plus-que-parfait."
+        "explanation": "Il avait couru : auxiliaire à l’imparfait."
       },
       {
         "text": "Il courut.",
@@ -371,7 +371,7 @@
           "Subjonctif plus-que-parfait",
           "Impératif passé"
         ],
-        "explanation": "« courut » : Passé antérieur."
+        "explanation": "Il eut couru : auxiliaire au passé simple."
       },
       {
         "text": "Il courra.",
@@ -387,7 +387,7 @@
           "Subjonctif plus-que-parfait",
           "Impératif passé"
         ],
-        "explanation": "« courra » : Futur antérieur."
+        "explanation": "Il aura couru : auxiliaire au futur."
       },
       {
         "text": "Il courrait.",
@@ -403,7 +403,7 @@
           "Subjonctif plus-que-parfait",
           "Impératif passé"
         ],
-        "explanation": "« courrait » : Conditionnel passé."
+        "explanation": "Il aurait couru : auxiliaire au conditionnel présent."
       },
       {
         "text": "Qu’il coure !",
@@ -419,7 +419,7 @@
           "Subjonctif plus-que-parfait",
           "Impératif passé"
         ],
-        "explanation": "« coure » : Subjonctif passé."
+        "explanation": "Qu’il ait couru : auxiliaire au subjonctif présent."
       },
       {
         "text": "Qu’il courût.",
@@ -435,7 +435,7 @@
           "Subjonctif plus-que-parfait",
           "Impératif passé"
         ],
-        "explanation": "« courût » : Subjonctif plus-que-parfait."
+        "explanation": "Qu’il eût couru : auxiliaire au subjonctif imparfait."
       },
       {
         "text": "Cours !",
@@ -451,7 +451,7 @@
           "Subjonctif plus-que-parfait",
           "Impératif passé"
         ],
-        "explanation": "« Cours » : Impératif passé."
+        "explanation": "Aie couru : auxiliaire à l’impératif présent."
       }
     ]
   },
@@ -467,7 +467,7 @@
           "Accompli",
           "Inaccompli"
         ],
-        "explanation": "« préparait » : Inaccompli."
+        "explanation": "L’imparfait envisage la préparation dans son déroulement."
       },
       {
         "text": "Elle avait préparé le repas.",
@@ -477,7 +477,7 @@
           "Accompli",
           "Inaccompli"
         ],
-        "explanation": "« avait préparé » : Accompli."
+        "explanation": "Le plus-que-parfait envisage la préparation comme achevée."
       },
       {
         "text": "Nous observons les oiseaux.",
@@ -487,7 +487,7 @@
           "Accompli",
           "Inaccompli"
         ],
-        "explanation": "« observons » : Inaccompli."
+        "explanation": "Le présent envisage l’observation dans son déroulement."
       },
       {
         "text": "Nous avons observé les oiseaux.",
@@ -497,7 +497,7 @@
           "Accompli",
           "Inaccompli"
         ],
-        "explanation": "« avons observé » : Accompli."
+        "explanation": "Le passé composé envisage l’observation comme achevée."
       },
       {
         "text": "Il attendra.",
@@ -507,7 +507,7 @@
           "Accompli",
           "Inaccompli"
         ],
-        "explanation": "« attendra » : Inaccompli."
+        "explanation": "Le futur simple envisage l’attente sans en marquer l’achèvement."
       },
       {
         "text": "Il aura attendu.",
@@ -517,7 +517,7 @@
           "Accompli",
           "Inaccompli"
         ],
-        "explanation": "« aura attendu » : Accompli."
+        "explanation": "Le futur antérieur envisage l’attente comme achevée à un moment futur."
       }
     ]
   },
@@ -533,7 +533,7 @@
           "Antériorité",
           "État résultant"
         ],
-        "explanation": "« a ouvert » : Antériorité."
+        "explanation": "L’ouverture précède la relecture."
       },
       {
         "text": "Il a cassé ses lunettes : il ne voit plus correctement.",
@@ -543,7 +543,7 @@
           "Antériorité",
           "État résultant"
         ],
-        "explanation": "« a cassé » : État résultant."
+        "explanation": "L’impossibilité de bien voir est le résultat de la casse."
       },
       {
         "text": "Il reconnut la chanson qu’il avait entendue la veille.",
@@ -553,7 +553,7 @@
           "Antériorité",
           "État résultant"
         ],
-        "explanation": "« avait entendue » : Antériorité."
+        "explanation": "L’écoute précède la reconnaissance."
       },
       {
         "text": "La neige avait fondu : le sol était détrempé.",
@@ -563,7 +563,7 @@
           "Antériorité",
           "État résultant"
         ],
-        "explanation": "« avait fondu » : État résultant."
+        "explanation": "Le sol détrempé est le résultat de la fonte."
       },
       {
         "text": "Quand tu auras fini, tu sortiras.",
@@ -573,7 +573,7 @@
           "Antériorité",
           "État résultant"
         ],
-        "explanation": "« auras fini » : Antériorité."
+        "explanation": "La fin du travail précède la sortie."
       },
       {
         "text": "Elle a perdu sa clé : elle ne peut plus entrer.",
@@ -583,7 +583,7 @@
           "Antériorité",
           "État résultant"
         ],
-        "explanation": "« a perdu » : État résultant."
+        "explanation": "L’impossibilité d’entrer résulte de la perte de la clé."
       }
     ]
   },
@@ -603,7 +603,7 @@
           "Futur proche",
           "Narration"
         ],
-        "explanation": "« remercie » : Énonciation."
+        "explanation": "Le remerciement a lieu au moment où le locuteur parle."
       },
       {
         "text": "Tous les étés, nous séjournons en Bretagne.",
@@ -617,7 +617,7 @@
           "Futur proche",
           "Narration"
         ],
-        "explanation": "« séjournons » : Habitude."
+        "explanation": "Tous les étés marque une répétition régulière."
       },
       {
         "text": "Le triangle possède trois côtés.",
@@ -631,7 +631,7 @@
           "Futur proche",
           "Narration"
         ],
-        "explanation": "« possède » : Vérité générale."
+        "explanation": "Cette propriété géométrique est indépendante du moment de parole."
       },
       {
         "text": "Il vient de rentrer.",
@@ -645,7 +645,7 @@
           "Futur proche",
           "Narration"
         ],
-        "explanation": "« vient » : Passé proche."
+        "explanation": "Venir de + infinitif situe le retour immédiatement avant le moment de parole."
       },
       {
         "text": "Nous embarquons dans une heure.",
@@ -659,7 +659,7 @@
           "Futur proche",
           "Narration"
         ],
-        "explanation": "« embarquons » : Futur proche."
+        "explanation": "Dans une heure situe l’embarquement après le moment de parole."
       },
       {
         "text": "En 1789, les révolutionnaires prennent la Bastille.",
@@ -673,7 +673,7 @@
           "Futur proche",
           "Narration"
         ],
-        "explanation": "« prennent » : Narration."
+        "explanation": "La date 1789 situe l’événement dans le passé : le présent sert à le raconter."
       },
       {
         "text": "Je vous annonce une bonne nouvelle.",
@@ -687,7 +687,7 @@
           "Futur proche",
           "Narration"
         ],
-        "explanation": "« annonce » : Énonciation."
+        "explanation": "L’annonce est faite au moment de parole."
       },
       {
         "text": "Chaque soir, le chat réclame sa pâtée.",
@@ -701,7 +701,7 @@
           "Futur proche",
           "Narration"
         ],
-        "explanation": "« réclame » : Habitude."
+        "explanation": "Chaque soir marque une répétition."
       },
       {
         "text": "La Terre tourne autour du Soleil.",
@@ -715,10 +715,10 @@
           "Futur proche",
           "Narration"
         ],
-        "explanation": "« tourne » : Vérité générale."
+        "explanation": "Il s’agit d’un fait astronomique indépendant du moment de parole."
       },
       {
-        "text": "Soudain, le chevalier dégaine son épée.",
+        "text": "Le chevalier avançait dans la forêt. Soudain, il dégaine son épée.",
         "target": "dégaine",
         "answer": "Narration",
         "options": [
@@ -729,7 +729,7 @@
           "Futur proche",
           "Narration"
         ],
-        "explanation": "« dégaine » : Narration."
+        "explanation": "Soudain introduit un événement dans un récit au présent."
       }
     ]
   },
@@ -747,7 +747,7 @@
           "Description",
           "Fait ultérieur dans un récit au passé"
         ],
-        "explanation": "« lisait » : Second plan."
+        "explanation": "La lecture constitue l’arrière-plan de la sonnerie."
       },
       {
         "text": "Chaque lundi, il nageait.",
@@ -759,7 +759,7 @@
           "Description",
           "Fait ultérieur dans un récit au passé"
         ],
-        "explanation": "« nageait » : Habitude."
+        "explanation": "Chaque lundi marque la répétition."
       },
       {
         "text": "La pièce était sombre et étroite.",
@@ -771,7 +771,7 @@
           "Description",
           "Fait ultérieur dans un récit au passé"
         ],
-        "explanation": "« était » : Description."
+        "explanation": "Les adjectifs décrivent la pièce."
       },
       {
         "text": "Il signa le contrat. Trois jours plus tard, il quittait le pays.",
@@ -783,7 +783,7 @@
           "Description",
           "Fait ultérieur dans un récit au passé"
         ],
-        "explanation": "« quittait » : Fait ultérieur dans un récit au passé."
+        "explanation": "Trois jours plus tard situe le départ après la signature."
       },
       {
         "text": "Les enfants dormaient quand le tonnerre gronda.",
@@ -795,7 +795,7 @@
           "Description",
           "Fait ultérieur dans un récit au passé"
         ],
-        "explanation": "« dormaient » : Second plan."
+        "explanation": "Le sommeil constitue l’arrière-plan du grondement."
       },
       {
         "text": "Tous les hivers, le lac gelait.",
@@ -807,7 +807,7 @@
           "Description",
           "Fait ultérieur dans un récit au passé"
         ],
-        "explanation": "« gelait » : Habitude."
+        "explanation": "Tous les hivers indique la répétition."
       },
       {
         "text": "Ses cheveux étaient noirs.",
@@ -819,7 +819,7 @@
           "Description",
           "Fait ultérieur dans un récit au passé"
         ],
-        "explanation": "« étaient » : Description."
+        "explanation": "L’adjectif noirs décrit les cheveux."
       },
       {
         "text": "Elle obtint son diplôme. Un mois plus tard, elle entrait dans la vie active.",
@@ -831,7 +831,7 @@
           "Description",
           "Fait ultérieur dans un récit au passé"
         ],
-        "explanation": "« entrait » : Fait ultérieur dans un récit au passé."
+        "explanation": "Un mois plus tard situe l’entrée dans la vie active après le diplôme."
       }
     ]
   },
@@ -850,7 +850,7 @@
           "Description",
           "Habitude"
         ],
-        "explanation": "« soufflait » : Second plan."
+        "explanation": "Le vent constitue l’arrière-plan de la rupture."
       },
       {
         "text": "Le vent soufflait quand la branche céda.",
@@ -863,7 +863,7 @@
           "Description",
           "Habitude"
         ],
-        "explanation": "« céda » : Action délimitée de premier plan."
+        "explanation": "La rupture est un événement délimité qui survient pendant que le vent souffle."
       },
       {
         "text": "Il ouvrit le coffre, prit la lettre et sortit.",
@@ -876,7 +876,7 @@
           "Description",
           "Habitude"
         ],
-        "explanation": "« prit » : Succession d’actions."
+        "explanation": "Les trois passés simples présentent des actions successives."
       },
       {
         "text": "La forêt était dense.",
@@ -889,7 +889,7 @@
           "Description",
           "Habitude"
         ],
-        "explanation": "« était » : Description."
+        "explanation": "L’adjectif dense décrit la forêt."
       },
       {
         "text": "Chaque matin, elle traversait le pont.",
@@ -902,7 +902,7 @@
           "Description",
           "Habitude"
         ],
-        "explanation": "« traversait » : Habitude."
+        "explanation": "Chaque matin marque la répétition."
       },
       {
         "text": "Il travaillait lorsque la lampe s’éteignit.",
@@ -915,7 +915,7 @@
           "Description",
           "Habitude"
         ],
-        "explanation": "« s’éteignit » : Action délimitée de premier plan."
+        "explanation": "L’extinction survient pendant le travail."
       },
       {
         "text": "Il descendit, courut et sauta.",
@@ -928,7 +928,7 @@
           "Description",
           "Habitude"
         ],
-        "explanation": "« courut » : Succession d’actions."
+        "explanation": "Les trois passés simples présentent une succession."
       },
       {
         "text": "La foule attendait quand le spectacle commença.",
@@ -941,7 +941,7 @@
           "Description",
           "Habitude"
         ],
-        "explanation": "« attendait » : Second plan."
+        "explanation": "L’attente constitue l’arrière-plan du début du spectacle."
       }
     ]
   },
@@ -960,7 +960,7 @@
           "Atténuation",
           "Hypothèse"
         ],
-        "explanation": "« arriverons » : Action à venir."
+        "explanation": "Samedi situe l’arrivée dans l’avenir."
       },
       {
         "text": "Il naquit en 1850 et deviendra médecin.",
@@ -973,10 +973,10 @@
           "Atténuation",
           "Hypothèse"
         ],
-        "explanation": "« deviendra » : Anticipation dans un récit au passé."
+        "explanation": "Le futur annonce un fait postérieur à la naissance dans un récit au passé."
       },
       {
-        "text": "Tu fermeras la fenêtre avant de partir.",
+        "text": "Le père ordonne : « Tu fermeras la fenêtre avant de partir ! »",
         "target": "fermeras",
         "answer": "Ordre ou conseil",
         "options": [
@@ -986,7 +986,7 @@
           "Atténuation",
           "Hypothèse"
         ],
-        "explanation": "« fermeras » : Ordre ou conseil."
+        "explanation": "Le locuteur impose une action à son interlocuteur."
       },
       {
         "text": "Je vous dirai que votre proposition me paraît délicate.",
@@ -999,7 +999,7 @@
           "Atténuation",
           "Hypothèse"
         ],
-        "explanation": "« dirai » : Atténuation."
+        "explanation": "Le futur adoucit l’expression de l’avis."
       },
       {
         "text": "On frappe : ce sera le livreur.",
@@ -1012,7 +1012,7 @@
           "Atténuation",
           "Hypothèse"
         ],
-        "explanation": "« sera » : Hypothèse."
+        "explanation": "Le locuteur suppose l’identité de la personne qui frappe."
       },
       {
         "text": "Vous aurez rangé vos affaires avant midi !",
@@ -1025,7 +1025,7 @@
           "Atténuation",
           "Hypothèse"
         ],
-        "explanation": "« aurez rangé » : Ordre ou conseil."
+        "explanation": "Le futur antérieur impose que le rangement soit achevé avant midi."
       },
       {
         "text": "Demain, le magasin ouvrira à neuf heures.",
@@ -1038,7 +1038,7 @@
           "Atténuation",
           "Hypothèse"
         ],
-        "explanation": "« ouvrira » : Action à venir."
+        "explanation": "Demain situe l’ouverture dans l’avenir."
       },
       {
         "text": "Ce bruit ? Ce sera le vent.",
@@ -1051,7 +1051,7 @@
           "Atténuation",
           "Hypothèse"
         ],
-        "explanation": "« sera » : Hypothèse."
+        "explanation": "Le locuteur suppose l’origine du bruit."
       }
     ]
   },
@@ -1070,7 +1070,7 @@
           "Demande polie",
           "Regret ou fait possible non réalisé"
         ],
-        "explanation": "« écrirait » : Futur dans le passé."
+        "explanation": "L’écriture est postérieure à la promesse passée."
       },
       {
         "text": "Si j’avais le temps, je jardinerais.",
@@ -1083,7 +1083,7 @@
           "Demande polie",
           "Regret ou fait possible non réalisé"
         ],
-        "explanation": "« jardinerais » : Hypothèse."
+        "explanation": "La proposition introduite par si pose une condition."
       },
       {
         "text": "J’aimerais découvrir le Japon.",
@@ -1096,7 +1096,7 @@
           "Demande polie",
           "Regret ou fait possible non réalisé"
         ],
-        "explanation": "« aimerais » : Souhait."
+        "explanation": "Le locuteur exprime un désir."
       },
       {
         "text": "Pourriez-vous fermer la porte ?",
@@ -1109,7 +1109,7 @@
           "Demande polie",
           "Regret ou fait possible non réalisé"
         ],
-        "explanation": "« Pourriez » : Demande polie."
+        "explanation": "La forme interrogative au conditionnel adoucit la demande."
       },
       {
         "text": "J’aurais préféré partir plus tôt.",
@@ -1122,7 +1122,7 @@
           "Demande polie",
           "Regret ou fait possible non réalisé"
         ],
-        "explanation": "« aurais préféré » : Regret ou fait possible non réalisé."
+        "explanation": "Le locuteur regrette de ne pas être parti plus tôt."
       },
       {
         "text": "Il pensait que nous gagnerions.",
@@ -1135,7 +1135,7 @@
           "Demande polie",
           "Regret ou fait possible non réalisé"
         ],
-        "explanation": "« gagnerions » : Futur dans le passé."
+        "explanation": "La victoire est envisagée après la pensée passée."
       },
       {
         "text": "Sans ce retard, nous aurions gagné.",
@@ -1148,10 +1148,10 @@
           "Demande polie",
           "Regret ou fait possible non réalisé"
         ],
-        "explanation": "« aurions gagné » : Regret ou fait possible non réalisé."
+        "explanation": "Sans ce retard pose une condition non réalisée : la victoire n’a pas eu lieu."
       },
       {
-        "text": "J’aurais souhaité obtenir un rendez-vous, s’il vous plaît.",
+        "text": "À l’accueil : « J’aurais souhaité obtenir un rendez-vous, s’il vous plaît. »",
         "target": "aurais souhaité",
         "answer": "Demande polie",
         "options": [
@@ -1161,13 +1161,13 @@
           "Demande polie",
           "Regret ou fait possible non réalisé"
         ],
-        "explanation": "« aurais souhaité » : Demande polie."
+        "explanation": "La formule au conditionnel passé atténue une demande de rendez-vous."
       }
     ]
   },
   {
     "title": "Indicatif ou subjonctif",
-    "prompt": "Quel mode convient dans ce contexte ?",
+    "prompt": "Identifie le mode de la forme citée et explique pourquoi il est employé.",
     "questions": [
       {
         "text": "Je sais qu’il viendra.",
@@ -1177,7 +1177,7 @@
           "Indicatif",
           "Subjonctif"
         ],
-        "explanation": "« viendra » : Indicatif."
+        "explanation": "Savoir présente la venue comme certaine."
       },
       {
         "text": "Je souhaite qu’il vienne.",
@@ -1187,7 +1187,7 @@
           "Indicatif",
           "Subjonctif"
         ],
-        "explanation": "« vienne » : Subjonctif."
+        "explanation": "Souhaiter présente la venue comme désirée."
       },
       {
         "text": "Il est possible qu’elle soit absente.",
@@ -1197,7 +1197,7 @@
           "Indicatif",
           "Subjonctif"
         ],
-        "explanation": "« soit » : Subjonctif."
+        "explanation": "Il est possible que exprime l’incertitude."
       },
       {
         "text": "Je constate qu’elle est absente.",
@@ -1207,7 +1207,7 @@
           "Indicatif",
           "Subjonctif"
         ],
-        "explanation": "« est » : Indicatif."
+        "explanation": "Constater présente l’absence comme un fait."
       },
       {
         "text": "Nous exigeons que vous répondiez.",
@@ -1217,7 +1217,7 @@
           "Indicatif",
           "Subjonctif"
         ],
-        "explanation": "« répondiez » : Subjonctif."
+        "explanation": "Exiger exprime une volonté."
       },
       {
         "text": "Je suis certain qu’il réussira.",
@@ -1227,7 +1227,7 @@
           "Indicatif",
           "Subjonctif"
         ],
-        "explanation": "« réussira » : Indicatif."
+        "explanation": "Être certain présente la réussite comme certaine."
       },
       {
         "text": "Elle doute qu’il puisse venir.",
@@ -1237,7 +1237,7 @@
           "Indicatif",
           "Subjonctif"
         ],
-        "explanation": "« puisse » : Subjonctif."
+        "explanation": "Douter exprime l’incertitude."
       },
       {
         "text": "Il affirme qu’il peut venir.",
@@ -1247,7 +1247,7 @@
           "Indicatif",
           "Subjonctif"
         ],
-        "explanation": "« peut » : Indicatif."
+        "explanation": "Affirmer présente la possibilité comme un fait."
       },
       {
         "text": "Je veux que tu fasses attention.",
@@ -1257,7 +1257,7 @@
           "Indicatif",
           "Subjonctif"
         ],
-        "explanation": "« fasses » : Subjonctif."
+        "explanation": "Vouloir exprime une volonté."
       },
       {
         "text": "Je remarque que tu fais attention.",
@@ -1267,13 +1267,13 @@
           "Indicatif",
           "Subjonctif"
         ],
-        "explanation": "« fais » : Indicatif."
+        "explanation": "Remarquer présente l’attention comme constatée."
       }
     ]
   },
   {
     "title": "Bilan",
-    "prompt": "Identifie précisément la forme ou sa valeur selon les choix proposés.",
+    "prompt": "Choisis l’analyse qui correspond à la forme verbale citée.",
     "questions": [
       {
         "text": "Il avait quitté la maison.",
@@ -1289,7 +1289,7 @@
           "Infinitif passé",
           "Participe présent"
         ],
-        "explanation": "« avait quitté » : Indicatif plus-que-parfait."
+        "explanation": "Auxiliaire à l’imparfait de l’indicatif + participe passé."
       },
       {
         "text": "Je souhaite que tu comprennes.",
@@ -1305,7 +1305,7 @@
           "Infinitif passé",
           "Participe présent"
         ],
-        "explanation": "« comprennes » : Subjonctif présent."
+        "explanation": "Souhaiter commande ici le subjonctif présent."
       },
       {
         "text": "Écoute attentivement !",
@@ -1321,7 +1321,7 @@
           "Infinitif passé",
           "Participe présent"
         ],
-        "explanation": "« Écoute » : Impératif présent."
+        "explanation": "L’ordre est formulé à l’impératif présent."
       },
       {
         "text": "Il annonça qu’il partirait.",
@@ -1337,7 +1337,7 @@
           "Infinitif passé",
           "Participe présent"
         ],
-        "explanation": "« partirait » : Conditionnel présent : futur dans le passé."
+        "explanation": "Le départ est postérieur à l’annonce passée."
       },
       {
         "text": "Chaque jour, elle écrit.",
@@ -1353,7 +1353,7 @@
           "Infinitif passé",
           "Participe présent"
         ],
-        "explanation": "« écrit » : Présent : habitude."
+        "explanation": "Chaque jour marque la répétition."
       },
       {
         "text": "Soudain, la vitre éclata.",
@@ -1369,7 +1369,7 @@
           "Infinitif passé",
           "Participe présent"
         ],
-        "explanation": "« éclata » : Passé simple : premier plan."
+        "explanation": "Soudain introduit un événement délimité."
       },
       {
         "text": "Après avoir marché, il se reposa.",
@@ -1385,7 +1385,7 @@
           "Infinitif passé",
           "Participe présent"
         ],
-        "explanation": "« avoir marché » : Infinitif passé."
+        "explanation": "Auxiliaire à l’infinitif + participe passé."
       },
       {
         "text": "Tremblant de froid, il entra.",
@@ -1401,7 +1401,7 @@
           "Infinitif passé",
           "Participe présent"
         ],
-        "explanation": "« Tremblant » : Participe présent."
+        "explanation": "La terminaison -ant marque le participe présent."
       }
     ]
   }
