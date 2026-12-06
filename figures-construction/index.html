@@ -1,8 +1,78 @@
-<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Les figures de construction — Mission Bac Français</title><style>*{box-sizing:border-box}body{font:17px/1.6 system-ui,sans-serif;color:#2b2d42;background:#e3eefb;max-width:1000px;margin:auto;padding:20px}h1,h2{color:#285c98}main{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}article{background:white;border-radius:16px;padding:18px}button{font:inherit;border:1px solid #285c98;border-radius:9px;padding:8px 12px;background:white;color:#285c98;cursor:pointer;margin:4px}button:disabled{opacity:1;cursor:default}button.good{background:#d9f3df;color:#165c30}button.bad{background:#fbe0df;color:#9c2626}small{display:block;color:#59637b}#score{font-weight:bold}a{color:#285c98}
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Les figures de construction — Mission Bac Français</title><style>*{box-sizing:border-box}body{font:17px/1.6 system-ui,sans-serif;color:#2b2d42;background:#e3eefb;max-width:1000px;margin:auto;padding:20px}h1,h2{color:#285c98}main{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}article{background:white;border-radius:16px;padding:18px}button{font:inherit;border:1px solid #285c98;border-radius:9px;padding:8px 12px;background:white;color:#285c98;cursor:pointer;margin:4px}button:disabled{opacity:1;cursor:default}button[aria-pressed=true]:not(:disabled){background:#285c98;color:white}button.good{background:#d9f3df;color:#165c30}button.bad{background:#fbe0df;color:#9c2626}small{display:block;color:#59637b}#score{font-weight:bold}a{color:#285c98}
 /* Harmonisation graphique Mission Bac Français */
 body{font-size:16px;line-height:1.7}
 body{box-sizing:border-box;width:100%;max-width:1100px;margin:0 auto;padding:24px}
 article{border-radius:24px;padding:24px}
 h1{color:#285c98;font-size:clamp(1.35rem,2.15vw,1.8rem);line-height:1.3;margin:0 0 12px}
 @media(max-width:650px){body{padding:12px}article{padding:14px}}
-</style><h1>Les figures de construction — Me tester</h1><p>Une seule réponse attendue. Certains extraits peuvent comporter plusieurs procédés.</p><p id="score" role="status"></p><main id="quiz"></main><p><button id="reset">Recommencer</button> <a href="https://missionbacfrancais.fr/les-figures-de-style/#construction">Revenir au cours</a></p><script>const qs=[["Je suis perdu, je suis assassiné ; on m’a coupé la gorge","Molière, L’Avare, acte IV, scène 7","Gradation","Harpagon passe d’un cri de détresse à l’idée d’être assassiné, puis à l’image concrète de la gorge coupée. Cette gradation ascendante rend sa panique comique après le vol de sa cassette."],["Qui produit la richesse en créant la misère","Hugo, Melancholia","Antithèse","Richesse et misère s’opposent."],["La beauté sur les fronts, dans les cœurs la pensée","Hugo, Melancholia","Chiasme","Nom + complément, puis complément + nom : ABBA."],["J’accuse le lieutenant-colonel du Paty de Clam […] J’accuse le général Mercier","Zola, J’accuse","Anaphore","La formule ouvre les accusations successives."],["dites-moi, et dites-moi bien sérieusement","Fontenelle, Second Soir","Répétition","La reprise insiste sur la demande."],["De savoir prier Dieu, m’aimer, coudre, et filer.","Molière, L’École des femmes","Énumération","La liste réduit les activités de la femme à quelques tâches."],["Tout est d’airain, tout est de fer.","Hugo, Melancholia","Parallélisme","Les deux propositions reprennent la même structure."],["d’autres visages, d’autres figures, d’autres mœurs","Fontenelle, Second Soir","Énumération","La liste insiste sur la diversité ; elle comporte aussi une anaphore."],["tant d’ardeur pour la liberté, et tant d’inclination à la servitude","Fontenelle, Second Soir","Antithèse","Liberté et servitude soulignent une contradiction humaine."],["donnés au hasard, reçus sans examen et suivis par habitude","Laclos, lettre 81","Parallélisme","Les trois groupes suivent le modèle participe passé + complément."]],options=["Antithèse","Parallélisme","Chiasme","Anaphore","Répétition","Énumération","Gradation"];let score=0,done=0;const root=document.getElementById('quiz');function status(){document.getElementById('score').textContent='Score : '+score+'/'+qs.length+' — '+done+'/'+qs.length+' réponses';}function start(){score=done=0;root.replaceChildren();qs.forEach((q,i)=>{const a=document.createElement('article'),p=document.createElement('p'),s=document.createElement('small'),h=document.createElement('strong'),f=document.createElement('p');h.textContent='Question '+(i+1)+' — Identifie la figure de style dans cette phrase.';p.textContent='« '+q[0]+' »';s.textContent=q[1];a.append(h,p,s);f.setAttribute('role','status');let bs=[];options.forEach(o=>{let b=document.createElement('button');b.textContent=o;bs.push(b);a.append(b);b.onclick=()=>{done++;if(o===q[2])score++;bs.forEach(x=>{x.disabled=true;if(x.textContent===q[2])x.classList.add('good');});if(o!==q[2])b.classList.add('bad');f.textContent=(o===q[2]?'Bravo ! ':'Réponse attendue : '+q[2]+'. ')+q[3];status();};});a.append(f);root.append(a);});status();}document.getElementById('reset').onclick=start;start();</script></html>
+</style><h1>Les figures de construction — Me tester</h1><p>Certaines questions demandent de choisir deux réponses.</p><p id="score" role="status"></p><main id="quiz"></main><p><button id="reset">Recommencer</button> <a href="https://missionbacfrancais.fr/les-figures-de-style/#construction">Revenir au cours</a></p><script>const qs=[["Je suis perdu, je suis assassiné ; on m’a coupé la gorge","Molière, L’Avare, acte IV, scène 7","Gradation","Harpagon passe d’un cri de détresse à l’idée d’être assassiné, puis à l’image concrète de la gorge coupée. Cette gradation ascendante rend sa panique comique après le vol de sa cassette."],["Qui produit la richesse en créant la misère","Hugo, Melancholia","Antithèse","Richesse et misère s’opposent."],["La beauté sur les fronts, dans les cœurs la pensée","Hugo, Melancholia","Chiasme","Nom + complément, puis complément + nom : ABBA."],["J’accuse le lieutenant-colonel du Paty de Clam […] J’accuse le général Mercier","Zola, J’accuse","Anaphore","La formule ouvre les accusations successives."],["dites-moi, et dites-moi bien sérieusement","Fontenelle, Second Soir","Répétition","La reprise insiste sur la demande."],["De savoir prier Dieu, m’aimer, coudre, et filer.","Molière, L’École des femmes","Énumération","La liste réduit les activités de la femme à quelques tâches."],["Tout est d’airain, tout est de fer.","Hugo, Melancholia","Parallélisme","Les deux propositions reprennent la même structure."],["d’autres visages, d’autres figures, d’autres mœurs","Fontenelle, Second Soir","Énumération","La liste insiste sur la diversité ; elle comporte aussi une anaphore."],["tant d’ardeur pour la liberté, et tant d’inclination à la servitude","Fontenelle, Second Soir",["Antithèse","Parallélisme"],"L’antithèse oppose « liberté » et « servitude ». Le parallélisme reprend le même schéma : « tant de » + nom + complément introduit par une préposition. Cette construction symétrique souligne la contradiction."],["donnés au hasard, reçus sans examen et suivis par habitude","Laclos, lettre 81","Parallélisme","Les trois groupes suivent le modèle participe passé + complément."]],options=["Antithèse","Parallélisme","Chiasme","Anaphore","Répétition","Énumération","Gradation"];let score=0,done=0;const root=document.getElementById('quiz');function status(){document.getElementById('score').textContent='Score : '+score+'/'+qs.length+' — '+done+'/'+qs.length+' réponses';}function start() {
+  score = done = 0;
+  root.replaceChildren();
+  qs.forEach(([quote, source, answer, explanation], i) => {
+    const expected = [answer].flat();
+    const multiple = expected.length > 1;
+    const card = document.createElement('article');
+    const heading = document.createElement('strong');
+    const excerpt = document.createElement('p');
+    const reference = document.createElement('small');
+    const feedback = document.createElement('p');
+    heading.textContent = 'Question ' + (i + 1) + (multiple
+      ? ' — Identifie les deux figures de style qui marquent l’opposition et la reprise de la structure. Choisis deux réponses.'
+      : ' — Identifie la figure de style dans cette phrase.');
+    excerpt.textContent = '« ' + quote + ' »';
+    reference.textContent = source;
+    feedback.setAttribute('role', 'status');
+    card.append(heading, excerpt, reference);
+
+    const selected = new Set();
+    function check(choices) {
+      done++;
+      const correct = expected.every(figure => choices.has(figure));
+      if (correct) score++;
+      buttons.forEach(button => {
+        button.disabled = true;
+        const figure = button.textContent;
+        if (expected.includes(figure)) button.classList.add('good');
+        else if (choices.has(figure)) button.classList.add('bad');
+      });
+      const label = multiple ? 'Réponses attendues : ' : 'Réponse attendue : ';
+      feedback.textContent = (correct ? 'Bravo ! ' : label + expected.join(' et ') + '. ') + explanation;
+      status();
+    }
+
+    const validate = document.createElement('button');
+    validate.textContent = 'Valider mes réponses';
+    validate.disabled = true;
+    validate.onclick = () => {
+      if (selected.size !== expected.length) return;
+      validate.disabled = true;
+      check(selected);
+    };
+    const buttons = options.map(figure => {
+      const button = document.createElement('button');
+      button.textContent = figure;
+      if (multiple) button.setAttribute('aria-pressed', 'false');
+      button.onclick = () => {
+        if (!multiple) {
+          check(new Set([figure]));
+          return;
+        }
+        if (selected.has(figure)) selected.delete(figure);
+        else if (selected.size < expected.length) selected.add(figure);
+        button.setAttribute('aria-pressed', String(selected.has(figure)));
+        validate.disabled = selected.size !== expected.length;
+      };
+      return button;
+    });
+    card.append(...buttons);
+    if (multiple) {
+      const actions = document.createElement('div');
+      actions.append(validate);
+      card.append(actions);
+    }
+    card.append(feedback);
+    root.append(card);
+  });
+  status();
+}
+document.getElementById('reset').onclick=start;start();</script></html>
