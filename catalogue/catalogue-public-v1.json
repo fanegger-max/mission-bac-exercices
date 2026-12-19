@@ -652,5 +652,113 @@
     "notion": "Question de grammaire",
     "title": "Banque interactive de grammaire du bac",
     "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html"
+  },
+  {
+    "module": "Préparation au bac",
+    "notion": "Bilans d’œuvres",
+    "title": "Bilan – Cahiers de Douai (Rimbaud)",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/bilan-rimbaud/?v=7958fd7"
+  },
+  {
+    "module": "Préparation au bac",
+    "notion": "Bilans d’œuvres",
+    "title": "Bilan – Entretiens sur la pluralité des mondes (Fontenelle)",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/bilan-fontenelle/?v=93207fe"
+  },
+  {
+    "module": "Préparation au bac",
+    "notion": "Bilans d’œuvres",
+    "title": "Bilan – Gargantua (Rabelais)",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/bilan-gargantua/?v=90a4e60"
+  },
+  {
+    "module": "Préparation au bac",
+    "notion": "Bilans d’œuvres",
+    "title": "Bilan – Manon Lescaut (Prévost)",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/bilan-manon-lescaut/?v=0c1b769"
+  },
+  {
+    "module": "Préparation au bac",
+    "notion": "Bilans d’œuvres",
+    "title": "Bilan – On ne badine pas avec l’amour (Musset)",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/bilan-musset/?v=ff1ea2c"
+  },
+  {
+    "module": "Notions littéraires",
+    "notion": "Histoire littéraire",
+    "title": "Bilan – Les Lumières",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/quiz-lumieres/?v=20261219-individuel"
+  },
+  {
+    "module": "Notions littéraires",
+    "notion": "Histoire littéraire",
+    "title": "Bilan – Le romantisme",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/quiz-romantisme/?v=20261219-individuel"
+  },
+  {
+    "module": "Préparation au bac",
+    "notion": "Dissertation",
+    "title": "Automatismes de la dissertation – Rimbaud",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-rimbaud.html"
+  },
+  {
+    "module": "Préparation au bac",
+    "notion": "Dissertation",
+    "title": "Automatismes de la dissertation – Fontenelle",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-fontenelle.html"
+  },
+  {
+    "module": "Préparation au bac",
+    "notion": "Dissertation",
+    "title": "Automatismes de la dissertation – Musset",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-musset.html"
+  },
+  {
+    "module": "Préparation au bac",
+    "notion": "Commentaire",
+    "title": "Atelier de commentaire – Hernani",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/atelier-hernani/"
+  },
+  {
+    "module": "Préparation au bac",
+    "notion": "Commentaire",
+    "title": "Synthèse – Hernani",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/synthese-hernani/"
+  },
+  {
+    "module": "Préparation au bac",
+    "notion": "Commentaire",
+    "title": "Construire le plan – Hernani",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/plan-hernani/?version=blocs-20261122"
+  },
+  {
+    "module": "Préparation au bac",
+    "notion": "Commentaire",
+    "title": "Rédiger l’introduction – Hernani",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/introduction-hernani/?v=3"
+  },
+  {
+    "module": "Préparation au bac",
+    "notion": "Commentaire",
+    "title": "Rédiger le paragraphe – Hernani",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/paragraphe-hernani/?v=1"
+  },
+  {
+    "module": "Préparation au bac",
+    "notion": "Commentaire",
+    "title": "Atelier d’analyse – Naïs Micoulin",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/atelier-nais-micoulin/"
+  },
+  {
+    "module": "Préparation au bac",
+    "notion": "Commentaire",
+    "title": "Atelier texte technique interprétation – Naïs Micoulin",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/atelier-nais-tti/"
+  },
+  {
+    "module": "Préparation au bac",
+    "notion": "Argumentation",
+    "title": "Entraînement à l’argumentation",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/argumentation/"
   }
 ]
