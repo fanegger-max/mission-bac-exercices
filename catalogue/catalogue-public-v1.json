@@ -646,5 +646,11 @@
     "notion": "Figures de style",
     "title": "Bilan interactif — 5 questions avec correction immédiate, explications et score.",
     "url": "https://fanegger-max.github.io/mission-bac-exercices/figures-attenuation/?v=20261219-verification-individuelle"
+  },
+  {
+    "module": "Préparation au bac",
+    "notion": "Question de grammaire",
+    "title": "Banque interactive de grammaire du bac",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html"
   }
 ]
