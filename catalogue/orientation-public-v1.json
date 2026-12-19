@@ -1,0 +1,329 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "id": "ORI-1",
+      "label": "J’ai du mal à comprendre les textes",
+      "items": [
+        {
+          "id": "ORI-1-1",
+          "label": "Je ne comprends pas certains mots.",
+          "title": "Enrichir mon vocabulaire",
+          "advice": "Essaie de déduire le sens du mot grâce à la phrase, puis vérifie dans un dictionnaire.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/expression-ecrite/enrichir-mon-vocabulaire/",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-1-2",
+          "label": "Je comprends l’histoire, mais je ne sais pas analyser le texte.",
+          "title": "Analyser un texte pas à pas",
+          "advice": "Apprends à passer de la compréhension à l’analyse.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/analyser-un-texte-litteraire-pas-a-pas/",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-1-3",
+          "label": "Je ne repère pas les procédés littéraires.",
+          "title": "Les figures de style",
+          "advice": "Commence par reconnaître les figures de style.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/les-figures-de-style/",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-1-4",
+          "label": "Je repère les procédés, mais je ne sais pas les expliquer.",
+          "title": "Atelier texte technique interprétation – Naïs Micoulin",
+          "advice": "Entraîne-toi à relier un procédé à son interprétation.",
+          "type": "exercise",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/atelier-nais-tti/",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-1-5",
+          "label": "Je ne comprends pas ce que l’auteur veut faire passer.",
+          "title": "Analyser un texte pas à pas",
+          "advice": "Appuie ton interprétation sur les indices du texte.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/analyser-un-texte-litteraire-pas-a-pas/",
+          "coverage": "available"
+        }
+      ]
+    },
+    {
+      "id": "ORI-2",
+      "label": "J’ai du mal à rédiger",
+      "items": [
+        {
+          "id": "ORI-2-1",
+          "label": "Mes phrases sont mal construites.",
+          "title": "Construire mes phrases",
+          "advice": "Revois la construction des phrases.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/expression-ecrite/construire-mes-phrases/",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-2-2",
+          "label": "Je répète toujours les mêmes mots.",
+          "title": "Des synonymes, des nuances",
+          "advice": "Apprends à varier ton vocabulaire.",
+          "type": "exercise",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/vocabulaire/des-synonymes-des-nuances.html",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-2-3",
+          "label": "Je ne trouve pas les mots précis pour exprimer mes idées.",
+          "title": "Des mots plus précis",
+          "advice": "Choisis des mots adaptés à ce que tu veux dire.",
+          "type": "exercise",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/vocabulaire/des-mots-plus-precis.html",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-2-4",
+          "label": "Je ne sais pas organiser mes idées.",
+          "title": "Les quatre éléments d’un paragraphe d’analyse",
+          "advice": "Reconnais le rôle de chaque élément du paragraphe.",
+          "type": "exercise",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/organiser-idees/les-quatre-elements-dun-paragraphe.html",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-2-5",
+          "label": "Je ne sais pas utiliser les citations.",
+          "title": "Bien insérer une citation",
+          "advice": "Apprends à intégrer une citation à ta phrase.",
+          "type": "exercise",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/ponctuation/bien-inserer-une-citation.html",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-2-6",
+          "label": "Je ne sais pas développer mes idées.",
+          "title": "Rédiger le paragraphe – Hernani",
+          "advice": "Entraîne-toi à développer une analyse.",
+          "type": "exercise",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/paragraphe-hernani/?v=1",
+          "coverage": "available"
+        }
+      ]
+    },
+    {
+      "id": "ORI-3",
+      "label": "Je fais beaucoup de fautes",
+      "items": [
+        {
+          "id": "ORI-3-1",
+          "label": "Je ne sais pas comment écrire certains mots.",
+          "title": "Les mots et expressions à maîtriser",
+          "advice": "Travaille les erreurs fréquentes.",
+          "type": "exercise",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/orthographe/les-mots-et-expressions-a-maitriser.html",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-3-2",
+          "label": "Je confonds des mots qui se prononcent de la même façon.",
+          "title": "Choisir le bon homophone",
+          "advice": "Appuie-toi sur le sens et la grammaire.",
+          "type": "exercise",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/orthographe/choisir-le-bon-homophone.html",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-3-3",
+          "label": "Je fais des erreurs d’accord.",
+          "title": "Les accords grammaticaux",
+          "advice": "Revois les règles d’accord.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/les-accords-seconde/",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-3-4",
+          "label": "Je ne sais pas où placer la ponctuation.",
+          "title": "Maîtriser la ponctuation",
+          "advice": "Apprends à repérer les liens entre les mots et les propositions.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/expression-ecrite/maitriser-la-ponctuation/",
+          "coverage": "available"
+        }
+      ]
+    },
+    {
+      "id": "ORI-4",
+      "label": "Je ne comprends pas la grammaire",
+      "items": [
+        {
+          "id": "ORI-4-1",
+          "label": "Je confonds la nature et la fonction des mots.",
+          "title": "Nature et fonctions grammaticales",
+          "advice": "Revois la différence entre nature et fonction.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/entrainement-nature-et-fonctions/",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-4-2",
+          "label": "Je ne sais pas reconnaître les types et les formes de phrase.",
+          "title": "Types et formes de phrase",
+          "advice": "Revois les critères de reconnaissance.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/2024/08/23/types-et-formes-de-phrase/",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-4-3",
+          "label": "Je ne comprends pas les propositions subordonnées.",
+          "title": "Qu’est-ce qu’une proposition ?",
+          "advice": "Commence par reconnaître les propositions.",
+          "type": "exercise",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche1.html?v=20261219-sequentiel-4",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-4-4",
+          "label": "Je ne comprends pas les temps et les modes des verbes.",
+          "title": "Le verbe",
+          "advice": "Revois les temps et les modes.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/le-verbe-seconde/",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-4-5",
+          "label": "Je ne sais pas justifier mes réponses en grammaire.",
+          "title": "Les manipulations grammaticales",
+          "advice": "Apprends à utiliser les manipulations pour justifier une analyse.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/les-manipulations-grammaticales/",
+          "coverage": "available"
+        }
+      ]
+    },
+    {
+      "id": "ORI-5",
+      "label": "Je ne sais pas comment réviser",
+      "items": [
+        {
+          "id": "ORI-5-1",
+          "label": "J’ai du mal à retenir mes cours.",
+          "title": "Mémoriser efficacement",
+          "advice": "Lis une petite partie du cours, cache-la, restitue l’essentiel de mémoire, vérifie puis recommence le lendemain et quelques jours plus tard.",
+          "type": "advice",
+          "url": null,
+          "coverage": "provisional"
+        },
+        {
+          "id": "ORI-5-2",
+          "label": "Je connais mal les œuvres étudiées.",
+          "title": "Les œuvres",
+          "advice": "Choisis l’œuvre que tu étudies et revois son cours.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/les-oeuvres/",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-5-3",
+          "label": "Je confonds les mouvements littéraires.",
+          "title": "Histoire littéraire",
+          "advice": "Compare les caractéristiques des mouvements.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/histoire-litteraire/",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-5-4",
+          "label": "Je ne sais pas si je maîtrise mon cours.",
+          "title": "Les bilans interactifs",
+          "advice": "Recherche « bilan » dans les exercices pour vérifier tes connaissances.",
+          "type": "catalogue",
+          "url": "#entrainement",
+          "coverage": "available"
+        }
+      ]
+    },
+    {
+      "id": "ORI-6",
+      "label": "Je prépare mon bac de français",
+      "items": [
+        {
+          "id": "ORI-6-1",
+          "label": "Je ne sais pas faire un commentaire.",
+          "title": "Le commentaire",
+          "advice": "Découvre la méthode étape par étape.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/lexplication-de-texte/",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-6-2",
+          "label": "Je ne sais pas faire une dissertation.",
+          "title": "La dissertation",
+          "advice": "Découvre la méthode étape par étape.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/methode-dissertation-bac-francais/",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-6-3",
+          "label": "Je ne sais pas faire une contraction de texte.",
+          "title": "La contraction",
+          "advice": "Découvre la méthode étape par étape.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/methode-contraction-de-texte/",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-6-4",
+          "label": "Je ne sais pas rédiger un essai.",
+          "title": "L’essai",
+          "advice": "Découvre la méthode étape par étape.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/methode-essai-bac-francais/",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-6-5",
+          "label": "Je ne sais pas préparer mon explication linéaire.",
+          "title": "L’analyse linéaire",
+          "advice": "Découvre la méthode étape par étape.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/analyse-lineaire/",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-6-6",
+          "label": "Je ne sais pas répondre à la question de grammaire.",
+          "title": "La question de grammaire",
+          "advice": "Découvre la méthode étape par étape.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/methode-question-grammaire-oral/",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-6-7",
+          "label": "Je ne sais pas préparer l’entretien.",
+          "title": "L’entretien",
+          "advice": "Découvre la méthode étape par étape.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/presenter-son-oeuvre-preferee-oral/",
+          "coverage": "available"
+        },
+        {
+          "id": "ORI-6-8",
+          "label": "J’ai du mal à lire un texte à voix haute.",
+          "title": "Lire à haute voix",
+          "advice": "Travaille la lecture expressive.",
+          "type": "page",
+          "url": "https://missionbacfrancais.fr/lire-a-haute-voix/",
+          "coverage": "available"
+        }
+      ]
+    }
+  ]
+}
