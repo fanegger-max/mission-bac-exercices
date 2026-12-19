@@ -1,0 +1,650 @@
+[
+  {
+    "module": "Expression écrite",
+    "notion": "Ponctuation",
+    "title": "Exercice 1 – Une phrase, plusieurs phrases ?",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/ponctuation/une-phrase-plusieurs-phrases.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Ponctuation",
+    "title": "Exercice 2 – Les virgules mal placées",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/ponctuation/les-virgules-mal-placees.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Ponctuation",
+    "title": "Exercice 3 – Respecter les liens syntaxiques",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/ponctuation/respecter-les-liens-syntaxiques.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Ponctuation",
+    "title": "Exercice 4 – À toi de placer les virgules !",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/ponctuation/placer-les-virgules.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Ponctuation",
+    "title": "Exercice 5 – Les virgules dans les énumérations",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/ponctuation/les-virgules-dans-les-enumerations.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Ponctuation",
+    "title": "Exercice 6 – À quoi servent les deux-points ?",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/ponctuation/a-quoi-servent-les-deux-points.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Ponctuation",
+    "title": "Exercice 7 – À toi de placer les deux-points !",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/ponctuation/placer-les-deux-points.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Ponctuation",
+    "title": "Exercice 8 – Bien insérer une citation",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/ponctuation/bien-inserer-une-citation.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Ponctuation",
+    "title": "Exercice 9 – Dans la peau du correcteur : les citations",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/ponctuation/dans-la-peau-du-correcteur-citations.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Ponctuation",
+    "title": "Exercice 10 – Corriger la ponctuation d’une copie",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/ponctuation/corriger-la-ponctuation-dune-copie.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Orthographe",
+    "title": "Exercice 1 – Les mots et expressions à maîtriser",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/orthographe/les-mots-et-expressions-a-maitriser.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Orthographe",
+    "title": "Exercice 2 – Écrire les mots sans modèle",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/orthographe/ecrire-les-mots-sans-modele.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Orthographe",
+    "title": "Exercice 3 – Les mots de l’analyse littéraire",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/orthographe/les-mots-de-lanalyse-litteraire.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Orthographe",
+    "title": "Exercice 4 – Écrire les mots de l’analyse littéraire",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/orthographe/ecrire-les-mots-de-lanalyse-litteraire.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Orthographe",
+    "title": "Exercice 5 – Choisir le bon homophone",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/orthographe/choisir-le-bon-homophone.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Orthographe",
+    "title": "Exercice 6 – Écrire le bon homophone",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/orthographe/ecrire-le-bon-homophone.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Orthographe",
+    "title": "Exercice 7 – Les accords dans le groupe nominal",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/orthographe/les-accords-dans-le-groupe-nominal.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Orthographe",
+    "title": "Exercice 8 – L’accord sujet-verbe : le sujet éloigné",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/orthographe/accord-sujet-verbe-sujet-eloigne.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Orthographe",
+    "title": "Exercice 9 – L’accord sujet-verbe : le sujet inversé",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/orthographe/accord-sujet-verbe-sujet-inverse.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Orthographe",
+    "title": "Exercice 10 – Les accords des adjectifs détachés et des attributs",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/orthographe/accords-adjectifs-detaches-et-attributs.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Orthographe",
+    "title": "Exercice 11 – L’accord du participe passé avec être et avoir",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/orthographe/accord-participe-passe-etre-et-avoir.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Vocabulaire",
+    "title": "Exercice 1 – Employer correctement le verbe « citer »",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/vocabulaire/employer-le-verbe-citer.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Vocabulaire",
+    "title": "Exercice 2 – Choisir le verbe le plus précis",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/vocabulaire/choisir-le-verbe-le-plus-precis.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Vocabulaire",
+    "title": "Exercice 3 – Comprendre les verbes de l’analyse littéraire",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/vocabulaire/comprendre-les-verbes-analyse-litteraire.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Vocabulaire",
+    "title": "Exercice 4 – Les nuances du vocabulaire du commentaire",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/vocabulaire/les-nuances-du-vocabulaire-du-commentaire.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Vocabulaire",
+    "title": "Exercice 5 – Des synonymes, des nuances",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/vocabulaire/des-synonymes-des-nuances.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Vocabulaire",
+    "title": "Exercice 6 – Des mots plus précis",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/vocabulaire/des-mots-plus-precis.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Vocabulaire",
+    "title": "Exercice 7 – Un mot, deux sens",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/vocabulaire/un-mot-deux-sens.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Vocabulaire",
+    "title": "Exercice 8 – Trouver le bon synonyme",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/vocabulaire/trouver-le-bon-synonyme.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Vocabulaire",
+    "title": "Exercice 9 – Réel, réaliste, fictif ou vraisemblable ?",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/vocabulaire/reel-realiste-fictif-vraisemblable.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Vocabulaire",
+    "title": "Exercice 10 – Irréaliste, irréel, surréaliste, surnaturel ou onirique ?",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/vocabulaire/irrealiste-irreel-surrealiste-surnaturel-onirique.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Vocabulaire",
+    "title": "Exercice 11 – Choisir le bon connecteur logique",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/vocabulaire/choisir-le-bon-connecteur-logique.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Vocabulaire",
+    "title": "Exercice 12 – Classer les connecteurs par rapport logique",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/vocabulaire/classer-les-connecteurs-par-rapport-logique.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Vocabulaire",
+    "title": "Exercice 13 – Améliorer mes formulations",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/vocabulaire/ameliorer-mes-formulations.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Vocabulaire",
+    "title": "Exercice 14 – Dans la peau du correcteur",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/vocabulaire/dans-la-peau-du-correcteur.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Vocabulaire",
+    "title": "Exercice 15 – Les bonnes associations lexicales",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/vocabulaire/les-bonnes-associations-lexicales.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Syntaxe",
+    "title": "Exercice 1 – Choisir la bonne préposition",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/syntaxe/choisir-la-bonne-preposition.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Syntaxe",
+    "title": "Exercice 2 – Repérer la phrase correctement construite",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/syntaxe/reperer-la-phrase-correctement-construite.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Syntaxe",
+    "title": "Exercice 3 – Choisir le bon pronom personnel",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/syntaxe/choisir-le-bon-pronom-personnel.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Syntaxe",
+    "title": "Exercice 4 – Choisir le bon pronom relatif",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/syntaxe/choisir-le-bon-pronom-relatif.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Syntaxe",
+    "title": "Exercice 5 – Reconnaître une phrase incomplète",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/syntaxe/reconnaitre-une-phrase-incomplete.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Syntaxe",
+    "title": "Exercice 6 – Compléter correctement une phrase",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/syntaxe/completer-correctement-une-phrase.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Organisation des idées",
+    "title": "Exercice 1 – Les quatre éléments d’un paragraphe d’analyse",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/organiser-idees/les-quatre-elements-dun-paragraphe.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Organisation des idées",
+    "title": "Exercice 2 – Dans les coulisses du commentaire",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/organiser-idees/dans-les-coulisses-du-commentaire.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Organisation des idées",
+    "title": "Exercice 3 – Un paragraphe dans le désordre",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/organiser-idees/un-paragraphe-dans-le-desordre.html"
+  },
+  {
+    "module": "Expression écrite",
+    "notion": "Organisation des idées",
+    "title": "Exercice 4 – À toi de compléter le commentaire !",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/exercices/expression-ecrite/organiser-idees/completer-le-commentaire.html"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Interrogation",
+    "title": "interrogation — Exercice 1",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/interrogation-exercice1.html"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Interrogation",
+    "title": "interrogation — Exercice 2",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/interrogation-exercice2.html"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Interrogation",
+    "title": "interrogation — Exercice 3",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/interrogation-exercice3.html?v=20261219-sequentiel-3"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Interrogation",
+    "title": "interrogation — Exercice 4",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/interrogation-exercice4.html"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Interrogation",
+    "title": "interrogation — Exercice 5",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/interrogation-exercice5.html"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Interrogation",
+    "title": "interrogation — Exercice 6",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/interrogation-exercice6.html"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Interrogation",
+    "title": "interrogation — Exercice 7",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/interrogation-exercice7.html"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Interrogation",
+    "title": "interrogation — Exercice 8",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/interrogation-exercice8.html"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Négation",
+    "title": "Exercice de négation 1",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/dormeur-du-val/"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Négation",
+    "title": "Exercice de négation 2",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/crapaud-corbiere/"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Négation",
+    "title": "Exercice de négation 3",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/crapaud-vois-tu-pas/"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Circonstancielle",
+    "title": "circonstancielle — Exercice 1",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html?v=20261219-sequentiel-2"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Circonstancielle",
+    "title": "circonstancielle — Exercice 2",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice2.html?v=20261219-sequentiel-2"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Circonstancielle",
+    "title": "circonstancielle — Exercice 3",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice3.html?v=20261219-sequentiel-2"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Circonstancielle",
+    "title": "circonstancielle — Exercice 4",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice4.html?v=20261219-sequentiel-2"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Circonstancielle",
+    "title": "circonstancielle — Exercice 5",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice5.html?v=20261219-sequentiel-2"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Circonstancielle",
+    "title": "circonstancielle — Exercice 6",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice6.html?v=20261219-sequentiel-2"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Circonstancielle",
+    "title": "circonstancielle — Exercice 7",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html?v=20261219-sequentiel-2"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Relative",
+    "title": "relative — Exercice 1",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice1.html?v=20261219-sequentiel-2"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Relative",
+    "title": "relative — Exercice 2",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice2.html?v=20261219-sequentiel-2"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Relative",
+    "title": "relative — Exercice 3",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice3.html?v=20261219-sequentiel-2"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Relative",
+    "title": "relative — Exercice 4",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice4.html?v=20261219-sequentiel-2"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Relative",
+    "title": "relative — Exercice 5",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice5.html?v=20261219-sequentiel-2"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Relative",
+    "title": "relative — Exercice 6",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice6.html?v=20261219-sequentiel-2"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Relative",
+    "title": "relative — Exercice 7",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html?v=20261219-sequentiel-2"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Relative",
+    "title": "relative — Exercice 8",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Accords",
+    "title": "Accord sujet-verbe",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/accords-grammaticaux/?ex=1&v=20261219-integre"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Accords",
+    "title": "Accord du participe passé",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/accords-grammaticaux/?ex=2&v=20261219-integre"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Accords",
+    "title": "Accords dans le groupe nominal",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/accords-grammaticaux/?ex=3&v=20261219-integre"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Accords",
+    "title": "Bilan général",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/accords-grammaticaux/?ex=4&v=20261219-integre"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Types et formes",
+    "title": "Exercice 1 – Identifier les types de phrases",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/types-phrases/exercice-1.html"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Types et formes",
+    "title": "Exercice 2 – Transformer le type d’une phrase",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/types-phrases/exercice-2.html"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Types et formes",
+    "title": "Exercice 1 – Identifier les formes de phrases",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/formes-phrases/?ex=1&v=20261219-allege-5"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Types et formes",
+    "title": "Exercice 2 – Transformer les formes de phrases",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/formes-phrases/?ex=2&v=20261219-allege-5"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Types et formes",
+    "title": "Exercice 3 – Retrouver la phrase de forme neutre, affirmative, active et personnelle",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/formes-phrases/?ex=3&v=20261219-allege-5"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Types et formes",
+    "title": "Exercice 4 – Varier les procédés de mise en relief",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/formes-phrases/?ex=4&v=20261219-allege-5"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Types et formes",
+    "title": "Exercice 5 – Cumuler les formes de phrases",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/formes-phrases/?ex=5&v=20261219-allege-5"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Fonctions",
+    "title": "Exercice 1 — Repérer les épithètes",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html?v=20261219-sequentiel"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Fonctions",
+    "title": "Exercice 2 — Repérer les compléments du nom",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html?v=20261219-sequentiel"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Fonctions",
+    "title": "Exercice 3 — Repérer les appositions",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice3.html?v=20261219-sequentiel"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Fonctions",
+    "title": "Exercice 4 — Distinguer les trois fonctions",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice4.html?v=20261219-sequentiel"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Fonctions",
+    "title": "Exercice 5 — Distinguer nature et fonction",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice5.html?v=20261219-sequentiel"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Fonctions",
+    "title": "Exercice 6 — Identifier le nom complété",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice6.html?v=20261219-sequentiel"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Fonctions",
+    "title": "Exercice 7 — Bilan sur un texte littéraire",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice7.html?v=20261219-sequentiel"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Fonctions",
+    "title": "À toi de transformer !",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-verbe-exercice5.html"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Fonctions",
+    "title": "8. Exercice Bilan sur les fonctions liées au verbe",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/bilan-fonctions/?v=20261219-integre"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Fonctions",
+    "title": "Identifier les circonstances",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-phrase/exercice-1.html"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Fonctions",
+    "title": "Justifier les fonctions",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-phrase/exercice-2.html"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Fonctions",
+    "title": "Bilan",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-phrase/exercice-3.html"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Fonctions",
+    "title": "La substitution",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/manipulations-grammaticales/exercice-1.html"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Fonctions",
+    "title": "Le déplacement",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/manipulations-grammaticales/exercice-2.html"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Fonctions",
+    "title": "La suppression",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/manipulations-grammaticales/exercice-3.html"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Fonctions",
+    "title": "Combiner les manipulations",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/manipulations-grammaticales/exercice-4.html"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Phrase complexe",
+    "title": "Exercice 1 — Qu’est-ce qu’une proposition ?",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche1.html?v=20261219-sequentiel-4"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Phrase complexe",
+    "title": "Exercice 2 — Les modes de liaison des propositions",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche2.html?v=20261219-sequentiel-4"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Phrase complexe",
+    "title": "Exercice 3 — Délimiter les propositions",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche3-corrigee.html?v=20261219-sequentiel-4"
+  },
+  {
+    "module": "Grammaire",
+    "notion": "Phrase complexe",
+    "title": "Exercice 4 — Identifier les types de subordonnées",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche4.html?v=20261219-sequentiel-4"
+  },
+  {
+    "module": "Notions littéraires",
+    "notion": "Versification",
+    "title": "Bilan interactif de versification",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/bilan-versification/?v=20261219-verification-individuelle"
+  },
+  {
+    "module": "Notions littéraires",
+    "notion": "Figures de style",
+    "title": "Bilan interactif — 10 questions avec correction immédiate, explications et score.",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/figures-construction/?v=20261219-verification-individuelle"
+  },
+  {
+    "module": "Notions littéraires",
+    "notion": "Figures de style",
+    "title": "Bilan interactif — 6 questions avec correction immédiate, explications et score.",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/figures-mots/?v=20261219-verification-individuelle"
+  },
+  {
+    "module": "Notions littéraires",
+    "notion": "Figures de style",
+    "title": "Bilan interactif — 10 questions avec correction immédiate, explications et score.",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/figures-images/?v=20261219-verification-individuelle"
+  },
+  {
+    "module": "Notions littéraires",
+    "notion": "Figures de style",
+    "title": "Bilan interactif — 5 questions avec correction immédiate, explications et score.",
+    "url": "https://fanegger-max.github.io/mission-bac-exercices/figures-attenuation/?v=20261219-verification-individuelle"
+  }
+]
